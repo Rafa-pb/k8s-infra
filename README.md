@@ -1,6 +1,3 @@
-Aqui está o arquivo completo formatado em um único bloco de código Markdown (delimitado por quatro crases ` ` ```` para que os blocos internos de bash e texto não quebrem a renderização):
-
-```markdown
 # Infraestrutura Kubernetes: Provisionamento Dinâmico com HPA e VPA (POI)
 
 **Disciplina:** Provisionamento e Otimização de Infraestrutura (POI), UFCG / LSD
