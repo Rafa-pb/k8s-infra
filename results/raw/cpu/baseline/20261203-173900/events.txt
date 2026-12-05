@@ -1,0 +1,71 @@
+LAST SEEN   TYPE      REASON              OBJECT                          MESSAGE
+17m         Normal    Scheduled           pod/app-cpu-775d876b45-bfrwp    Successfully assigned default/app-cpu-775d876b45-bfrwp to minikube
+17m         Normal    SuccessfulCreate    replicaset/app-cpu-775d876b45   Created pod: app-cpu-775d876b45-bfrwp
+17m         Normal    ScalingReplicaSet   deployment/app-cpu              Scaled up replica set app-cpu-775d876b45 from 0 to 1
+17m         Normal    Pulled              pod/app-cpu-775d876b45-bfrwp    Container image "app-cpu:1.0" already present on machine and can be accessed by the pod
+17m         Normal    Started             pod/app-cpu-775d876b45-bfrwp    Container started
+17m         Normal    Created             pod/app-cpu-775d876b45-bfrwp    Container created
+17m         Normal    Killing             pod/app-cpu-869fdf896b-kpvjx    Stopping container app
+17m         Normal    Scheduled           pod/app-cpu-775d876b45-tkz45    Successfully assigned default/app-cpu-775d876b45-tkz45 to minikube
+17m         Normal    ScalingReplicaSet   deployment/app-cpu              Scaled up replica set app-cpu-775d876b45 from 1 to 2
+17m         Normal    SuccessfulDelete    replicaset/app-cpu-869fdf896b   Deleted pod: app-cpu-869fdf896b-kpvjx
+17m         Normal    ScalingReplicaSet   deployment/app-cpu              Scaled down replica set app-cpu-869fdf896b from 2 to 1
+17m         Normal    SuccessfulCreate    replicaset/app-cpu-775d876b45   Created pod: app-cpu-775d876b45-tkz45
+17m         Normal    Created             pod/app-cpu-775d876b45-tkz45    Container created
+17m         Normal    Pulled              pod/app-cpu-775d876b45-tkz45    Container image "app-cpu:1.0" already present on machine and can be accessed by the pod
+17m         Normal    Started             pod/app-cpu-775d876b45-tkz45    Container started
+16m         Normal    ScalingReplicaSet   deployment/app-cpu              Scaled down replica set app-cpu-869fdf896b from 1 to 0
+16m         Normal    SuccessfulDelete    replicaset/app-cpu-869fdf896b   Deleted pod: app-cpu-869fdf896b-bhvbc
+16m         Normal    Killing             pod/app-cpu-869fdf896b-bhvbc    Stopping container app
+12m         Normal    Scheduled           pod/app-cpu-7d574f5dcd-xk679    Successfully assigned default/app-cpu-7d574f5dcd-xk679 to minikube
+12m         Normal    SuccessfulCreate    replicaset/app-cpu-7d574f5dcd   Created pod: app-cpu-7d574f5dcd-xk679
+12m         Normal    ScalingReplicaSet   deployment/app-cpu              Scaled up replica set app-cpu-7d574f5dcd from 0 to 1
+12m         Normal    Pulled              pod/app-cpu-7d574f5dcd-xk679    Container image "app-cpu:1.0" already present on machine and can be accessed by the pod
+12m         Normal    Created             pod/app-cpu-7d574f5dcd-xk679    Container created
+12m         Normal    Started             pod/app-cpu-7d574f5dcd-xk679    Container started
+12m         Normal    Scheduled           pod/app-cpu-7d574f5dcd-6qrcr    Successfully assigned default/app-cpu-7d574f5dcd-6qrcr to minikube
+12m         Normal    SuccessfulCreate    replicaset/app-cpu-7d574f5dcd   Created pod: app-cpu-7d574f5dcd-6qrcr
+12m         Normal    Killing             pod/app-cpu-775d876b45-bfrwp    Stopping container app
+12m         Normal    SuccessfulDelete    replicaset/app-cpu-775d876b45   Deleted pod: app-cpu-775d876b45-bfrwp
+12m         Normal    ScalingReplicaSet   deployment/app-cpu              Scaled up replica set app-cpu-7d574f5dcd from 1 to 2
+12m         Normal    ScalingReplicaSet   deployment/app-cpu              Scaled down replica set app-cpu-775d876b45 from 2 to 1
+12m         Warning   Unhealthy           pod/app-cpu-775d876b45-bfrwp    Readiness probe failed: Get "http://10.244.0.15:8080/": dial tcp 10.244.0.15:8080: connect: connection refused
+12m         Normal    Started             pod/app-cpu-7d574f5dcd-6qrcr    Container started
+12m         Normal    Created             pod/app-cpu-7d574f5dcd-6qrcr    Container created
+12m         Normal    Pulled              pod/app-cpu-7d574f5dcd-6qrcr    Container image "app-cpu:1.0" already present on machine and can be accessed by the pod
+11m         Normal    SuccessfulDelete    replicaset/app-cpu-775d876b45   Deleted pod: app-cpu-775d876b45-tkz45
+11m         Normal    Killing             pod/app-cpu-775d876b45-tkz45    Stopping container app
+11m         Normal    ScalingReplicaSet   deployment/app-cpu              Scaled down replica set app-cpu-775d876b45 from 1 to 0
+11m         Warning   Unhealthy           pod/app-cpu-775d876b45-tkz45    Readiness probe failed: Get "http://10.244.0.16:8080/": dial tcp 10.244.0.16:8080: connect: connection refused
+9m33s       Normal    ScalingReplicaSet   deployment/app-cpu              Scaled up replica set app-cpu-6c49cdf884 from 0 to 1
+9m33s       Normal    SuccessfulCreate    replicaset/app-cpu-6c49cdf884   Created pod: app-cpu-6c49cdf884-8kknz
+9m33s       Normal    Scheduled           pod/app-cpu-6c49cdf884-8kknz    Successfully assigned default/app-cpu-6c49cdf884-8kknz to minikube
+9m32s       Normal    Started             pod/app-cpu-6c49cdf884-8kknz    Container started
+9m32s       Normal    Created             pod/app-cpu-6c49cdf884-8kknz    Container created
+9m32s       Normal    Pulled              pod/app-cpu-6c49cdf884-8kknz    Container image "app-cpu:1.0" already present on machine and can be accessed by the pod
+9m21s       Normal    Killing             pod/app-cpu-7d574f5dcd-xk679    Stopping container app
+9m21s       Normal    SuccessfulDelete    replicaset/app-cpu-7d574f5dcd   Deleted pod: app-cpu-7d574f5dcd-xk679
+9m21s       Normal    SuccessfulCreate    replicaset/app-cpu-6c49cdf884   Created pod: app-cpu-6c49cdf884-2xb5z
+9m21s       Normal    Scheduled           pod/app-cpu-6c49cdf884-2xb5z    Successfully assigned default/app-cpu-6c49cdf884-2xb5z to minikube
+9m20s       Normal    Pulled              pod/app-cpu-6c49cdf884-2xb5z    Container image "app-cpu:1.0" already present on machine and can be accessed by the pod
+9m19s       Normal    Started             pod/app-cpu-6c49cdf884-2xb5z    Container started
+9m19s       Normal    Created             pod/app-cpu-6c49cdf884-2xb5z    Container created
+9m9s        Normal    Killing             pod/app-cpu-7d574f5dcd-6qrcr    Stopping container app
+9m9s        Normal    SuccessfulDelete    replicaset/app-cpu-7d574f5dcd   Deleted pod: app-cpu-7d574f5dcd-6qrcr
+5m44s       Normal    SuccessfulCreate    replicaset/app-cpu-7b8588d74d   Created pod: app-cpu-7b8588d74d-trrqh
+5m44s       Normal    Scheduled           pod/app-cpu-7b8588d74d-trrqh    Successfully assigned default/app-cpu-7b8588d74d-trrqh to minikube
+5m43s       Normal    Started             pod/app-cpu-7b8588d74d-trrqh    Container started
+5m43s       Normal    Created             pod/app-cpu-7b8588d74d-trrqh    Container created
+5m43s       Normal    Pulled              pod/app-cpu-7b8588d74d-trrqh    Container image "app-cpu:1.0" already present on machine and can be accessed by the pod
+5m33s       Normal    Killing             pod/app-cpu-6c49cdf884-8kknz    Stopping container app
+5m33s       Normal    SuccessfulDelete    replicaset/app-cpu-6c49cdf884   Deleted pod: app-cpu-6c49cdf884-8kknz
+5m32s       Normal    SuccessfulCreate    replicaset/app-cpu-7b8588d74d   Created pod: app-cpu-7b8588d74d-ppn6w
+5m32s       Normal    Scheduled           pod/app-cpu-7b8588d74d-ppn6w    Successfully assigned default/app-cpu-7b8588d74d-ppn6w to minikube
+5m31s       Normal    Pulled              pod/app-cpu-7b8588d74d-ppn6w    Container image "app-cpu:1.0" already present on machine and can be accessed by the pod
+5m31s       Normal    Created             pod/app-cpu-7b8588d74d-ppn6w    Container created
+5m30s       Normal    Started             pod/app-cpu-7b8588d74d-ppn6w    Container started
+5m19s       Normal    Killing             pod/app-cpu-6c49cdf884-2xb5z    Stopping container app
+5m19s       Warning   Unhealthy           pod/app-cpu-6c49cdf884-2xb5z    Readiness probe failed: Get "http://10.244.0.20:8080/": dial tcp 10.244.0.20:8080: connect: connection refused
+5m19s       Normal    SuccessfulDelete    replicaset/app-cpu-6c49cdf884   Deleted pod: app-cpu-6c49cdf884-2xb5z
+5m19s       Normal    ScalingReplicaSet   deployment/app-cpu              (combined from similar events): Scaled down replica set app-cpu-6c49cdf884 from 1 to 0
+18s         Warning   Unhealthy           pod/app-cpu-7b8588d74d-trrqh    Readiness probe failed: Get "http://10.244.0.21:8080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)

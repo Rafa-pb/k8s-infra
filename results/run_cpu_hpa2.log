@@ -1,0 +1,252 @@
+Saída: /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/cpu/cpu-hpa-conservador/20261203-184020
+>> 1/6 Reset: removendo HPAs/VPAs e restaurando cpu (2 réplicas, requests originais)
+No resources found
+No resources found
+deployment.apps/app-cpu unchanged
+service/app-cpu unchanged
+deployment.apps/app-cpu scaled
+deployment.apps/app-cpu restarted
+Waiting for deployment "app-cpu" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "app-cpu" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "app-cpu" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "app-cpu" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "app-cpu" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "app-cpu" rollout to finish: 1 old replicas are pending termination...
+deployment "app-cpu" successfully rolled out
+>> 2/6 Aplicando política: k8s/hpa/cpu-hpa-conservador.yaml
+horizontalpodautoscaler.autoscaling/hpa-cpu-conservador created
+>> 3/6 Estado inicial
+2026-12-03T18:41:39Z
+NAME                       READY   STATUS    RESTARTS   AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+app-cpu-5bdcb69845-92svt   1/1     Running   0          76s   10.244.0.41   minikube   <none>           <none>
+app-cpu-5bdcb69845-gtwvg   1/1     Running   0          63s   10.244.0.42   minikube   <none>           <none>
+NAME                       CPU_REQ   MEM_REQ   CPU_LIM   MEM_LIM
+app-cpu-5bdcb69845-92svt   250m      64Mi      1         256Mi
+app-cpu-5bdcb69845-gtwvg   250m      64Mi      1         256Mi
+NAME                                                      REFERENCE            TARGETS              MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/hpa-cpu-conservador   Deployment/app-cpu   cpu: <unknown>/80%   2         4         2          21s
+>> 4/6 Iniciando coletor de métricas (a cada 5s)
+>> 5/6 Teste de carga: low:5:60,medium:20:90,high:50:120,cooldown:0:420
+URL: http://192.168.49.2:30080/cpu?n=3000000
+
+=== fase 'low': 5 clientes por 60s ===
+  t=  10s  req=  28  erros=  0  média=1.525s
+  t=  20s  req=  24  erros=  0  média=1.898s
+  t=  30s  req=  24  erros=  0  média=2.439s
+  t=  40s  req=  23  erros=  0  média=1.796s
+  t=  50s  req=  25  erros=  0  média=2.104s
+  t=  60s  req=  29  erros=  0  média=1.932s
+[low] req=153 ok=153 erros=0 rps=2.55 média=1.940s p50=1.966s p95=3.497s p99=3.754s
+
+=== fase 'medium': 20 clientes por 90s ===
+  t=  10s  req=  26  erros=  0  média=6.566s
+  t=  20s  req=  46  erros=  0  média=4.438s
+  t=  30s  req=  50  erros=  0  média=4.064s
+  t=  40s  req=  46  erros=  0  média=4.032s
+  t=  50s  req=  43  erros=  0  média=4.359s
+  t=  60s  req=  44  erros=  0  média=4.912s
+  t=  70s  req=  41  erros=  0  média=3.870s
+  t=  80s  req=  50  erros=  0  média=3.509s
+  t=  90s  req=  36  erros=  0  média=4.966s
+[medium] req=377 ok=377 erros=0 rps=4.19 média=4.405s p50=3.833s p95=11.217s p99=12.382s
+
+=== fase 'high': 50 clientes por 120s ===
+  t=  10s  req=  30  erros=  0  média=10.510s
+  t=  20s  req=  41  erros=  0  média=11.535s
+  t=  30s  req=  56  erros=  0  média=11.636s
+  t=  40s  req=  31  erros=  0  média=8.794s
+  t=  50s  req=  51  erros=  0  média=14.055s
+  t=  60s  req=  38  erros=  0  média=12.870s
+  t=  70s  req=  41  erros=  0  média=9.714s
+  t=  80s  req=  36  erros=  0  média=8.842s
+  t=  90s  req=  50  erros=  0  média=15.927s
+  t= 100s  req=  40  erros=  0  média=11.590s
+  t= 110s  req=  48  erros=  0  média=9.983s
+  t= 120s  req=  46  erros=  0  média=11.306s
+[high] req=488 ok=488 erros=0 rps=4.07 média=11.443s p50=9.901s p95=26.796s p99=29.294s
+
+=== fase 'cooldown': 0 clientes por 420s ===
+  t=  10s  req=  46  erros=  0  média=13.245s
+  t=  20s  req=   4  erros=  0  média=12.280s
+  t=  30s  req=   0  erros=  0  média=nans
+  t=  40s  req=   0  erros=  0  média=nans
+  t=  50s  req=   0  erros=  0  média=nans
+  t=  60s  req=   0  erros=  0  média=nans
+  t=  70s  req=   0  erros=  0  média=nans
+  t=  80s  req=   0  erros=  0  média=nans
+  t=  90s  req=   0  erros=  0  média=nans
+  t= 100s  req=   0  erros=  0  média=nans
+  t= 110s  req=   0  erros=  0  média=nans
+  t= 120s  req=   0  erros=  0  média=nans
+  t= 130s  req=   0  erros=  0  média=nans
+  t= 140s  req=   0  erros=  0  média=nans
+  t= 150s  req=   0  erros=  0  média=nans
+  t= 160s  req=   0  erros=  0  média=nans
+  t= 170s  req=   0  erros=  0  média=nans
+  t= 180s  req=   0  erros=  0  média=nans
+  t= 190s  req=   0  erros=  0  média=nans
+  t= 200s  req=   0  erros=  0  média=nans
+  t= 210s  req=   0  erros=  0  média=nans
+  t= 220s  req=   0  erros=  0  média=nans
+  t= 230s  req=   0  erros=  0  média=nans
+  t= 240s  req=   0  erros=  0  média=nans
+  t= 250s  req=   0  erros=  0  média=nans
+  t= 260s  req=   0  erros=  0  média=nans
+  t= 270s  req=   0  erros=  0  média=nans
+  t= 280s  req=   0  erros=  0  média=nans
+  t= 290s  req=   0  erros=  0  média=nans
+  t= 300s  req=   0  erros=  0  média=nans
+  t= 310s  req=   0  erros=  0  média=nans
+  t= 320s  req=   0  erros=  0  média=nans
+  t= 330s  req=   0  erros=  0  média=nans
+  t= 340s  req=   0  erros=  0  média=nans
+  t= 350s  req=   0  erros=  0  média=nans
+  t= 360s  req=   0  erros=  0  média=nans
+  t= 370s  req=   0  erros=  0  média=nans
+  t= 380s  req=   0  erros=  0  média=nans
+  t= 390s  req=   0  erros=  0  média=nans
+  t= 400s  req=   0  erros=  0  média=nans
+  t= 410s  req=   0  erros=  0  média=nans
+  t= 420s  req=   0  erros=  0  média=nans
+[cooldown] sem requisições
+
+1093 requisições gravadas em /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/cpu/cpu-hpa-conservador/20261203-184020/requests.csv
+>> 6/6 Estado final
+2026-12-03T18:53:11Z
+NAME                       READY   STATUS    RESTARTS   AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+app-cpu-5bdcb69845-4z9s4   1/1     Running   0          10m   10.244.0.44   minikube   <none>           <none>
+app-cpu-5bdcb69845-gtwvg   1/1     Running   0          12m   10.244.0.42   minikube   <none>           <none>
+NAME                       CPU_REQ   MEM_REQ   CPU_LIM   MEM_LIM   RESTARTS
+app-cpu-5bdcb69845-4z9s4   250m      64Mi      1         256Mi     0
+app-cpu-5bdcb69845-gtwvg   250m      64Mi      1         256Mi     0
+NAME                                                      REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/hpa-cpu-conservador   Deployment/app-cpu   cpu: 1%/80%   2         4         2          11m
+Concluído: /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/cpu/cpu-hpa-conservador/20261203-184020
+Saída: /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/cpu/cpu-hpa-agressivo/20261203-185321
+>> 1/6 Reset: removendo HPAs/VPAs e restaurando cpu (2 réplicas, requests originais)
+No resources found
+No resources found
+deployment.apps/app-cpu unchanged
+service/app-cpu unchanged
+deployment.apps/app-cpu scaled
+deployment.apps/app-cpu restarted
+Waiting for deployment spec update to be observed...
+Waiting for deployment "app-cpu" rollout to finish: 0 out of 2 new replicas have been updated...
+Waiting for deployment "app-cpu" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "app-cpu" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "app-cpu" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "app-cpu" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "app-cpu" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "app-cpu" rollout to finish: 1 old replicas are pending termination...
+deployment "app-cpu" successfully rolled out
+>> 2/6 Aplicando política: k8s/hpa/cpu-hpa-agressivo.yaml
+horizontalpodautoscaler.autoscaling/hpa-cpu-agressivo created
+>> 3/6 Estado inicial
+2026-12-03T18:54:42Z
+NAME                      READY   STATUS    RESTARTS   AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+app-cpu-ccb97fff4-q2fq7   1/1     Running   0          78s   10.244.0.45   minikube   <none>           <none>
+app-cpu-ccb97fff4-zlq7w   1/1     Running   0          63s   10.244.0.46   minikube   <none>           <none>
+NAME                      CPU_REQ   MEM_REQ   CPU_LIM   MEM_LIM
+app-cpu-ccb97fff4-q2fq7   250m      64Mi      1         256Mi
+app-cpu-ccb97fff4-zlq7w   250m      64Mi      1         256Mi
+NAME                                                    REFERENCE            TARGETS              MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/hpa-cpu-agressivo   Deployment/app-cpu   cpu: <unknown>/40%   2         8         2          21s
+>> 4/6 Iniciando coletor de métricas (a cada 5s)
+>> 5/6 Teste de carga: low:5:60,medium:20:90,high:50:120,cooldown:0:420
+URL: http://192.168.49.2:30080/cpu?n=3000000
+
+=== fase 'low': 5 clientes por 60s ===
+  t=  10s  req=  27  erros=  0  média=1.552s
+  t=  20s  req=  28  erros=  0  média=1.881s
+  t=  30s  req=  28  erros=  0  média=1.547s
+  t=  40s  req=  24  erros=  0  média=2.255s
+  t=  50s  req=  26  erros=  0  média=2.141s
+  t=  60s  req=  22  erros=  0  média=2.021s
+[low] req=155 ok=155 erros=0 rps=2.58 média=1.885s p50=1.750s p95=3.653s p99=3.854s
+
+=== fase 'medium': 20 clientes por 90s ===
+  t=  10s  req=  20  erros=  0  média=3.135s
+  t=  20s  req=  43  erros=  0  média=6.742s
+  t=  30s  req=  64  erros=  0  média=3.439s
+  t=  40s  req=  63  erros=  0  média=3.208s
+  t=  50s  req=  61  erros=  0  média=3.267s
+  t=  60s  req=  65  erros=  0  média=3.236s
+  t=  70s  req=  64  erros=  0  média=2.893s
+  t=  80s  req=  65  erros=  0  média=3.094s
+  t=  90s  req=  67  erros=  0  média=3.129s
+[medium] req=507 ok=507 erros=0 rps=5.63 média=3.477s p50=2.416s p95=9.376s p99=14.314s
+
+=== fase 'high': 50 clientes por 120s ===
+  t=  10s  req=  47  erros=  0  média=6.837s
+  t=  20s  req=  60  erros=  0  média=6.222s
+  t=  30s  req=  62  erros=  0  média=4.636s
+  t=  40s  req=  66  erros=  0  média=7.539s
+  t=  50s  req=  58  erros=  0  média=8.789s
+  t=  60s  req=  56  erros=  0  média=7.809s
+  t=  70s  req=  56  erros=  0  média=12.105s
+  t=  80s  req=  59  erros=  0  média=11.007s
+  t=  90s  req=  58  erros=  0  média=8.328s
+  t= 100s  req=  45  erros=  0  média=10.451s
+  t= 110s  req=  55  erros=  0  média=8.773s
+  t= 120s  req=  59  erros=  0  média=10.919s
+[high] req=661 ok=661 erros=0 rps=5.51 média=8.551s p50=3.574s p95=33.632s p99=44.815s
+
+=== fase 'cooldown': 0 clientes por 420s ===
+  t=  10s  req=  50  erros=  0  média=11.809s
+  t=  20s  req=   0  erros=  0  média=nans
+  t=  30s  req=   0  erros=  0  média=nans
+  t=  40s  req=   0  erros=  0  média=nans
+  t=  50s  req=   0  erros=  0  média=nans
+  t=  60s  req=   0  erros=  0  média=nans
+  t=  70s  req=   0  erros=  0  média=nans
+  t=  80s  req=   0  erros=  0  média=nans
+  t=  90s  req=   0  erros=  0  média=nans
+  t= 100s  req=   0  erros=  0  média=nans
+  t= 110s  req=   0  erros=  0  média=nans
+  t= 120s  req=   0  erros=  0  média=nans
+  t= 130s  req=   0  erros=  0  média=nans
+  t= 140s  req=   0  erros=  0  média=nans
+  t= 150s  req=   0  erros=  0  média=nans
+  t= 160s  req=   0  erros=  0  média=nans
+  t= 170s  req=   0  erros=  0  média=nans
+  t= 180s  req=   0  erros=  0  média=nans
+  t= 190s  req=   0  erros=  0  média=nans
+  t= 200s  req=   0  erros=  0  média=nans
+  t= 210s  req=   0  erros=  0  média=nans
+  t= 220s  req=   0  erros=  0  média=nans
+  t= 230s  req=   0  erros=  0  média=nans
+  t= 240s  req=   0  erros=  0  média=nans
+  t= 250s  req=   0  erros=  0  média=nans
+  t= 260s  req=   0  erros=  0  média=nans
+  t= 270s  req=   0  erros=  0  média=nans
+  t= 280s  req=   0  erros=  0  média=nans
+  t= 290s  req=   0  erros=  0  média=nans
+  t= 300s  req=   0  erros=  0  média=nans
+  t= 310s  req=   0  erros=  0  média=nans
+  t= 320s  req=   0  erros=  0  média=nans
+  t= 330s  req=   0  erros=  0  média=nans
+  t= 340s  req=   0  erros=  0  média=nans
+  t= 350s  req=   0  erros=  0  média=nans
+  t= 360s  req=   0  erros=  0  média=nans
+  t= 370s  req=   0  erros=  0  média=nans
+  t= 380s  req=   0  erros=  0  média=nans
+  t= 390s  req=   0  erros=  0  média=nans
+  t= 400s  req=   0  erros=  0  média=nans
+  t= 410s  req=   0  erros=  0  média=nans
+  t= 420s  req=   0  erros=  0  média=nans
+[cooldown] sem requisições
+
+1398 requisições gravadas em /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/cpu/cpu-hpa-agressivo/20261203-185321/requests.csv
+>> 6/6 Estado final
+2026-12-03T19:06:14Z
+NAME                      READY   STATUS    RESTARTS   AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+app-cpu-ccb97fff4-9k5vh   1/1     Running   0          10m   10.244.0.50   minikube   <none>           <none>
+app-cpu-ccb97fff4-rxvvm   1/1     Running   0          10m   10.244.0.52   minikube   <none>           <none>
+app-cpu-ccb97fff4-zr82p   1/1     Running   0          10m   10.244.0.51   minikube   <none>           <none>
+NAME                      CPU_REQ   MEM_REQ   CPU_LIM   MEM_LIM   RESTARTS
+app-cpu-ccb97fff4-9k5vh   250m      64Mi      1         256Mi     0
+app-cpu-ccb97fff4-rxvvm   250m      64Mi      1         256Mi     0
+app-cpu-ccb97fff4-zr82p   250m      64Mi      1         256Mi     0
+NAME                                                    REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/hpa-cpu-agressivo   Deployment/app-cpu   cpu: 1%/40%   2         8         3          11m
+Concluído: /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/cpu/cpu-hpa-agressivo/20261203-185321

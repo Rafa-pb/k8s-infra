@@ -1,0 +1,119 @@
+LAST SEEN   TYPE      REASON                         OBJECT                                        MESSAGE
+59m         Warning   Unhealthy                      pod/app-memory-969bb77c5-9jm5x                Readiness probe failed: Get "http://10.244.0.77:8080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+58m         Normal    Killing                        pod/app-io-1                                  Stopping container app
+58m         Normal    Scheduled                      pod/app-io-1                                  Successfully assigned default/app-io-1 to minikube
+58m         Normal    Pulled                         pod/app-io-1                                  Container image "app-io:1.0" already present on machine and can be accessed by the pod
+58m         Normal    Created                        pod/app-io-1                                  Container created
+58m         Normal    Started                        pod/app-io-1                                  Container started
+58m         Normal    Killing                        pod/app-io-0                                  Stopping container app
+58m         Normal    Scheduled                      pod/app-io-0                                  Successfully assigned default/app-io-0 to minikube
+58m         Normal    Pulled                         pod/app-io-0                                  Container image "app-io:1.0" already present on machine and can be accessed by the pod
+58m         Normal    Started                        pod/app-io-0                                  Container started
+58m         Normal    Created                        pod/app-io-0                                  Container created
+53m         Normal    Killing                        pod/app-io-1                                  Stopping container app
+53m         Normal    Scheduled                      pod/app-io-1                                  Successfully assigned default/app-io-1 to minikube
+53m         Normal    Created                        pod/app-io-1                                  Container created
+53m         Normal    Pulled                         pod/app-io-1                                  Container image "app-io:1.0" already present on machine and can be accessed by the pod
+53m         Normal    Started                        pod/app-io-1                                  Container started
+52m         Normal    Killing                        pod/app-io-0                                  Stopping container app
+52m         Normal    Scheduled                      pod/app-io-0                                  Successfully assigned default/app-io-0 to minikube
+52m         Normal    Pulled                         pod/app-io-0                                  Container image "app-io:1.0" already present on machine and can be accessed by the pod
+52m         Normal    Started                        pod/app-io-0                                  Container started
+52m         Normal    Created                        pod/app-io-0                                  Container created
+51m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/hpa-io-rapido         failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+51m         Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/hpa-io-rapido         invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+50m         Normal    SuccessfulRescale              horizontalpodautoscaler/hpa-io-rapido         New size: 4; reason: cpu resource utilization (percentage of request) above target
+50m         Normal    SuccessfulCreate               statefulset/app-io                            Create Claim data-app-io-2 Pod app-io-2 in StatefulSet app-io success
+50m         Normal    ExternalProvisioning           persistentvolumeclaim/data-app-io-2           Waiting for a volume to be created either by the external provisioner 'k8s.io/minikube-hostpath' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+50m         Normal    Provisioning                   persistentvolumeclaim/data-app-io-2           External provisioner is provisioning volume for claim "default/data-app-io-2"
+50m         Normal    ProvisioningSucceeded          persistentvolumeclaim/data-app-io-2           Successfully provisioned volume pvc-f53bbfe9-8586-479a-a489-4b2d5bf970cd
+50m         Warning   FailedScheduling               pod/app-io-2                                  0/1 nodes are available: pod has unbound immediate PersistentVolumeClaims. not found
+50m         Normal    Scheduled                      pod/app-io-2                                  Successfully assigned default/app-io-2 to minikube
+49m         Normal    Pulled                         pod/app-io-2                                  Container image "app-io:1.0" already present on machine and can be accessed by the pod
+49m         Normal    Created                        pod/app-io-2                                  Container created
+49m         Normal    Started                        pod/app-io-2                                  Container started
+49m         Normal    SuccessfulCreate               statefulset/app-io                            Create Claim data-app-io-3 Pod app-io-3 in StatefulSet app-io success
+49m         Normal    ExternalProvisioning           persistentvolumeclaim/data-app-io-3           Waiting for a volume to be created either by the external provisioner 'k8s.io/minikube-hostpath' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+49m         Normal    Provisioning                   persistentvolumeclaim/data-app-io-3           External provisioner is provisioning volume for claim "default/data-app-io-3"
+49m         Normal    SuccessfulCreate               statefulset/app-io                            Create Pod app-io-3 in StatefulSet app-io successful
+49m         Normal    ProvisioningSucceeded          persistentvolumeclaim/data-app-io-3           Successfully provisioned volume pvc-820aa1a1-67c8-4d22-a571-284d65b58091
+49m         Warning   FailedScheduling               pod/app-io-3                                  0/1 nodes are available: pod has unbound immediate PersistentVolumeClaims. not found
+49m         Normal    Scheduled                      pod/app-io-3                                  Successfully assigned default/app-io-3 to minikube
+49m         Normal    Pulled                         pod/app-io-3                                  Container image "app-io:1.0" already present on machine and can be accessed by the pod
+49m         Normal    Created                        pod/app-io-3                                  Container created
+49m         Normal    Started                        pod/app-io-3                                  Container started
+48m         Normal    SuccessfulRescale              horizontalpodautoscaler/hpa-io-rapido         New size: 5; reason: cpu resource utilization (percentage of request) above target
+48m         Normal    SuccessfulCreate               statefulset/app-io                            Create Claim data-app-io-4 Pod app-io-4 in StatefulSet app-io success
+48m         Normal    SuccessfulCreate               statefulset/app-io                            Create Pod app-io-4 in StatefulSet app-io successful
+48m         Normal    Provisioning                   persistentvolumeclaim/data-app-io-4           External provisioner is provisioning volume for claim "default/data-app-io-4"
+48m         Normal    ExternalProvisioning           persistentvolumeclaim/data-app-io-4           Waiting for a volume to be created either by the external provisioner 'k8s.io/minikube-hostpath' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+48m         Normal    ProvisioningSucceeded          persistentvolumeclaim/data-app-io-4           Successfully provisioned volume pvc-c02948c5-73f0-406d-9807-687e04b47ac5
+47m         Warning   FailedScheduling               pod/app-io-4                                  0/1 nodes are available: pod has unbound immediate PersistentVolumeClaims. not found
+42m         Warning   FailedScheduling               pod/app-io-4                                  0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+41m         Normal    SuccessfulRescale              horizontalpodautoscaler/hpa-io-rapido         New size: 2; reason: All metrics below target
+41m         Normal    Killing                        pod/app-io-3                                  Stopping container app
+41m         Normal    SuccessfulDelete               statefulset/app-io                            Delete Pod app-io-3 in StatefulSet app-io successful
+41m         Normal    SuccessfulDelete               statefulset/app-io                            Delete Pod app-io-4 in StatefulSet app-io successful
+41m         Normal    Killing                        pod/app-io-2                                  Stopping container app
+41m         Warning   Unhealthy                      pod/app-io-2                                  Readiness probe failed: Get "http://10.244.0.84:8080/": dial tcp 10.244.0.84:8080: connect: connection refused
+40m         Normal    Killing                        pod/app-io-1                                  Stopping container app
+40m         Normal    Scheduled                      pod/app-io-1                                  Successfully assigned default/app-io-1 to minikube
+40m         Normal    Pulled                         pod/app-io-1                                  Container image "app-io:1.0" already present on machine and can be accessed by the pod
+40m         Normal    Created                        pod/app-io-1                                  Container created
+40m         Normal    Started                        pod/app-io-1                                  Container started
+39m         Normal    Killing                        pod/app-io-0                                  Stopping container app
+39m         Normal    Scheduled                      pod/app-io-0                                  Successfully assigned default/app-io-0 to minikube
+39m         Normal    Pulled                         pod/app-io-0                                  Container image "app-io:1.0" already present on machine and can be accessed by the pod
+39m         Normal    Started                        pod/app-io-0                                  Container started
+39m         Normal    Created                        pod/app-io-0                                  Container created
+38m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/hpa-io-estabilizado   failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+38m         Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/hpa-io-estabilizado   invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+37m         Normal    SuccessfulRescale              horizontalpodautoscaler/hpa-io-estabilizado   New size: 3; reason: cpu resource utilization (percentage of request) above target
+37m         Normal    SuccessfulCreate               statefulset/app-io                            Create Pod app-io-2 in StatefulSet app-io successful
+37m         Normal    Scheduled                      pod/app-io-2                                  Successfully assigned default/app-io-2 to minikube
+37m         Normal    Pulled                         pod/app-io-2                                  Container image "app-io:1.0" already present on machine and can be accessed by the pod
+37m         Normal    Created                        pod/app-io-2                                  Container created
+37m         Normal    Started                        pod/app-io-2                                  Container started
+31m         Normal    SuccessfulDelete               statefulset/app-io                            Delete Pod app-io-2 in StatefulSet app-io successful
+31m         Normal    SuccessfulRescale              horizontalpodautoscaler/hpa-io-estabilizado   New size: 2; reason: All metrics below target
+31m         Normal    Killing                        pod/app-io-2                                  Stopping container app
+27m         Normal    Killing                        pod/app-io-1                                  Stopping container app
+27m         Normal    Scheduled                      pod/app-io-1                                  Successfully assigned default/app-io-1 to minikube
+27m         Normal    Started                        pod/app-io-1                                  Container started
+27m         Normal    Created                        pod/app-io-1                                  Container created
+27m         Normal    Pulled                         pod/app-io-1                                  Container image "app-io:1.0" already present on machine and can be accessed by the pod
+26m         Normal    Killing                        pod/app-io-0                                  Stopping container app
+26m         Normal    Scheduled                      pod/app-io-0                                  Successfully assigned default/app-io-0 to minikube
+26m         Normal    Created                        pod/app-io-0                                  Container created
+26m         Normal    Started                        pod/app-io-0                                  Container started
+26m         Normal    Pulled                         pod/app-io-0                                  Container image "app-io:1.0" already present on machine and can be accessed by the pod
+16m         Normal    Killing                        pod/app-io-1                                  Stopping container app
+16m         Normal    SuccessfulDelete               statefulset/app-io                            Delete Pod app-io-1 in StatefulSet app-io successful
+16m         Normal    Scheduled                      pod/app-io-1                                  Successfully assigned default/app-io-1 to minikube
+16m         Normal    Pulled                         pod/app-io-1                                  Container image "app-io:1.0" already present on machine and can be accessed by the pod
+16m         Normal    Created                        pod/app-io-1                                  Container created
+16m         Normal    Started                        pod/app-io-1                                  Container started
+15m         Normal    Killing                        pod/app-io-0                                  Stopping container app
+15m         Normal    SuccessfulDelete               statefulset/app-io                            Delete Pod app-io-0 in StatefulSet app-io successful
+15m         Normal    Scheduled                      pod/app-io-0                                  Successfully assigned default/app-io-0 to minikube
+15m         Normal    Started                        pod/app-io-0                                  Container started
+15m         Normal    Created                        pod/app-io-0                                  Container created
+15m         Normal    Pulled                         pod/app-io-0                                  Container image "app-io:1.0" already present on machine and can be accessed by the pod
+13m         Normal    EvictedByVPA                   pod/app-io-1                                  Pod was evicted by VPA Updater to apply resource recommendation.
+13m         Normal    Killing                        pod/app-io-1                                  Stopping container app
+13m         Normal    EvictedPod                     verticalpodautoscaler/vpa-io-auto             VPA Updater evicted Pod app-io-1 to apply resource recommendation.
+13m         Normal    SuccessfulCreate               statefulset/app-io                            Create Pod app-io-1 in StatefulSet app-io successful
+13m         Normal    Scheduled                      pod/app-io-1                                  Successfully assigned default/app-io-1 to minikube
+13m         Normal    Pulled                         pod/app-io-1                                  Container image "app-io:1.0" already present on machine and can be accessed by the pod
+13m         Normal    Created                        pod/app-io-1                                  Container created
+12m         Normal    Started                        pod/app-io-1                                  Container started
+12m         Normal    EvictedByVPA                   pod/app-io-0                                  Pod was evicted by VPA Updater to apply resource recommendation.
+12m         Normal    EvictedPod                     verticalpodautoscaler/vpa-io-auto             VPA Updater evicted Pod app-io-0 to apply resource recommendation.
+12m         Normal    Killing                        pod/app-io-0                                  Stopping container app
+12m         Warning   Unhealthy                      pod/app-io-0                                  Readiness probe failed: Get "http://10.244.0.93:8080/": dial tcp 10.244.0.93:8080: connect: connection refused
+12m         Normal    Scheduled                      pod/app-io-0                                  Successfully assigned default/app-io-0 to minikube
+12m         Normal    SuccessfulCreate               statefulset/app-io                            Create Pod app-io-0 in StatefulSet app-io successful
+12m         Normal    Pulled                         pod/app-io-0                                  Container image "app-io:1.0" already present on machine and can be accessed by the pod
+12m         Normal    Created                        pod/app-io-0                                  Container created
+12m         Normal    Started                        pod/app-io-0                                  Container started
+102s        Warning   FailedScheduling               pod/app-memory-969bb77c5-9fbrk                0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.

@@ -1,0 +1,7 @@
+2026-12-03T19:54:43Z
+NAME                          READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+app-memory-7dcb4b4477-8p6fc   1/1     Running   0          5m19s   10.244.0.67   minikube   <none>           <none>
+app-memory-7dcb4b4477-92ljn   1/1     Running   0          5m32s   10.244.0.66   minikube   <none>           <none>
+NAME                          CPU_REQ   MEM_REQ   CPU_LIM   MEM_LIM   RESTARTS
+app-memory-7dcb4b4477-8p6fc   100m      256Mi     500m      1Gi       0
+app-memory-7dcb4b4477-92ljn   100m      256Mi     500m      1Gi       0

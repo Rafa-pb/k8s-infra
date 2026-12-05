@@ -1,0 +1,5 @@
+NAME           MODE   CPU     MEM     PROVIDED   AGE   MINREPLICAS   OOMSECONDS
+vpa-cpu-auto   Auto   1101m   250Mi   True       10m                 
+NAME                       CPU_REQ   MEM_REQ
+app-cpu-7cf64d4659-cc2xc   1101m     250Mi
+app-cpu-7cf64d4659-lj46l   1101m     250Mi

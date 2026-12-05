@@ -1,0 +1,9 @@
+2026-12-03T17:57:32Z
+NAME                      READY   STATUS    RESTARTS   AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+app-cpu-f695fbf75-b7vg4   1/1     Running   0          78s   10.244.0.27   minikube   <none>           <none>
+app-cpu-f695fbf75-skwvw   1/1     Running   0          64s   10.244.0.28   minikube   <none>           <none>
+NAME                      CPU_REQ   MEM_REQ   CPU_LIM   MEM_LIM
+app-cpu-f695fbf75-b7vg4   250m      64Mi      1         256Mi
+app-cpu-f695fbf75-skwvw   250m      64Mi      1         256Mi
+NAME                                                    REFERENCE            TARGETS              MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/hpa-cpu-agressivo   Deployment/app-cpu   cpu: <unknown>/40%   2         8         2          21s

@@ -1,0 +1,55 @@
+Name:         vpa-memory-auto
+Namespace:    default
+Labels:       <none>
+Annotations:  <none>
+API Version:  autoscaling.k8s.io/v1
+Kind:         VerticalPodAutoscaler
+Metadata:
+  Creation Timestamp:  2026-12-03T20:32:43Z
+  Generation:          1
+  Resource Version:    610212
+  UID:                 4977972f-4036-4da4-abf0-105981573dd7
+Spec:
+  Resource Policy:
+    Container Policies:
+      Container Name:  app
+      Controlled Resources:
+        cpu
+        memory
+      Max Allowed:
+        Cpu:     1
+        Memory:  1Gi
+      Min Allowed:
+        Cpu:     100m
+        Memory:  64Mi
+  Target Ref:
+    API Version:  apps/v1
+    Kind:         Deployment
+    Name:         app-memory
+  Update Policy:
+    Update Mode:  Auto
+Status:
+  Conditions:
+    Last Transition Time:  2026-12-03T20:33:42Z
+    Status:                True
+    Type:                  RecommendationProvided
+  Observed Generation:     1
+  Recommendation:
+    Container Recommendations:
+      Container Name:  app
+      Lower Bound:
+        Cpu:     481m
+        Memory:  250Mi
+      Target:
+        Cpu:     587m
+        Memory:  442809964
+      Uncapped Target:
+        Cpu:     587m
+        Memory:  442809964
+      Upper Bound:
+        Cpu:     1
+        Memory:  1Gi
+Events:
+  Type    Reason      Age   From         Message
+  ----    ------      ----  ----         -------
+  Normal  EvictedPod  11m   vpa-updater  VPA Updater evicted Pod app-memory-969bb77c5-lwqs7 to apply resource recommendation.

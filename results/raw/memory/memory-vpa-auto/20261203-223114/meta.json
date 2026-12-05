@@ -1,0 +1,2 @@
+{"app":"memory","policy":"memory-vpa-auto","manifest":"k8s/vpa/memory-vpa-auto.yaml","url":"http://192.168.49.2:30080/memory?size=1500",
+ "phases":"low:5:60,medium:20:90,high:40:120","warmup_s":600,"start":1796337759,"end":1796338030}

@@ -1,0 +1,57 @@
+Name:         vpa-cpu-auto
+Namespace:    default
+Labels:       <none>
+Annotations:  <none>
+API Version:  autoscaling.k8s.io/v1
+Kind:         VerticalPodAutoscaler
+Metadata:
+  Creation Timestamp:  2026-12-03T19:23:57Z
+  Generation:          1
+  Resource Version:    605114
+  UID:                 bfbb5659-e2c0-4d40-875d-b1d8cc24ffce
+Spec:
+  Resource Policy:
+    Container Policies:
+      Container Name:  app
+      Controlled Resources:
+        cpu
+        memory
+      Max Allowed:
+        Cpu:     2
+        Memory:  512Mi
+      Min Allowed:
+        Cpu:     100m
+        Memory:  64Mi
+  Target Ref:
+    API Version:  apps/v1
+    Kind:         Deployment
+    Name:         app-cpu
+  Update Policy:
+    Update Mode:  Auto
+Status:
+  Conditions:
+    Last Transition Time:  2026-12-03T19:24:57Z
+    Status:                True
+    Type:                  RecommendationProvided
+  Observed Generation:     1
+  Recommendation:
+    Container Recommendations:
+      Container Name:  app
+      Lower Bound:
+        Cpu:     806m
+        Memory:  250Mi
+      Target:
+        Cpu:     1101m
+        Memory:  250Mi
+      Uncapped Target:
+        Cpu:     1101m
+        Memory:  250Mi
+      Upper Bound:
+        Cpu:     2
+        Memory:  512Mi
+Events:
+  Type    Reason      Age   From         Message
+  ----    ------      ----  ----         -------
+  Normal  EvictedPod  13m   vpa-updater  VPA Updater evicted Pod app-cpu-7cf64d4659-8m2zk to apply resource recommendation.
+  Normal  EvictedPod  12m   vpa-updater  VPA Updater evicted Pod app-cpu-7cf64d4659-wj9pm to apply resource recommendation.
+  Normal  EvictedPod  11m   vpa-updater  VPA Updater evicted Pod app-cpu-7cf64d4659-hszzt to apply resource recommendation.

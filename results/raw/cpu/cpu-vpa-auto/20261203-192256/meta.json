@@ -1,0 +1,2 @@
+{"app":"cpu","policy":"cpu-vpa-auto","manifest":"k8s/vpa/cpu-vpa-auto.yaml","url":"http://192.168.49.2:30080/cpu?n=3000000",
+ "phases":"low:5:60,medium:20:90,high:50:120","warmup_s":600,"start":1796326466,"end":1796326748}

@@ -1,0 +1,5 @@
+NAME              MODE   CPU    MEM         PROVIDED   AGE   MINREPLICAS   OOMSECONDS
+vpa-memory-auto   Auto   587m   442809964   True       10m                 
+NAME                         CPU_REQ   MEM_REQ
+app-memory-969bb77c5-9fbrk   587m      250Mi
+app-memory-969bb77c5-9jm5x   100m      256Mi

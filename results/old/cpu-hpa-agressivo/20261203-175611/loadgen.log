@@ -1,0 +1,75 @@
+URL: http://192.168.49.2:30080/cpu?n=3000000
+
+=== fase 'low': 5 clientes por 60s ===
+  t=  10s  req=  21  erros=  0  média=1.919s
+  t=  20s  req=  31  erros=  0  média=1.818s
+  t=  30s  req=  26  erros=  0  média=1.827s
+  t=  40s  req=  21  erros=  0  média=2.283s
+  t=  50s  req=  20  erros=  0  média=2.518s
+  t=  60s  req=  21  erros=  0  média=2.380s
+[low] req=140 ok=140 erros=0 rps=2.33 média=2.089s p50=2.123s p95=3.550s p99=3.770s
+
+=== fase 'medium': 20 clientes por 90s ===
+  t=  10s  req=  20  erros=  0  média=4.956s
+  t=  20s  req=  33  erros=  0  média=5.721s
+  t=  30s  req=  47  erros=  0  média=5.000s
+  t=  40s  req=  56  erros=  0  média=4.246s
+  t=  50s  req=  58  erros=  0  média=3.049s
+  t=  60s  req=  57  erros=  0  média=4.286s
+  t=  70s  req=  50  erros=  0  média=2.409s
+  t=  80s  req=  55  erros=  0  média=4.795s
+  t=  90s  req=  58  erros=  0  média=3.297s
+[medium] req=429 ok=429 erros=0 rps=4.77 média=4.026s p50=2.129s p95=14.398s p99=16.692s
+
+=== fase 'high': 50 clientes por 120s ===
+  t=  10s  req=  27  erros=  0  média=6.763s
+  t=  20s  req=  52  erros=  0  média=7.145s
+  t=  30s  req=  51  erros=  0  média=7.886s
+  t=  40s  req=  56  erros=  0  média=10.921s
+  t=  50s  req=  53  erros=  0  média=9.805s
+  t=  60s  req=  51  erros=  0  média=9.822s
+  t=  70s  req=  48  erros=  0  média=6.386s
+  t=  80s  req=  55  erros=  0  média=16.642s
+  t=  90s  req=  47  erros=  0  média=15.785s
+  t= 100s  req=  55  erros=  0  média=10.916s
+  t= 110s  req=  52  erros=  0  média=8.778s
+  t= 120s  req=  61  erros=  0  média=7.599s
+[high] req=588 ok=588 erros=0 rps=4.90 média=9.514s p50=4.680s p95=43.197s p99=52.854s
+
+=== fase 'cooldown': 0 clientes por 330s ===
+  t=  10s  req=  50  erros=  0  média=11.973s
+  t=  20s  req=   0  erros=  0  média=nans
+  t=  30s  req=   0  erros=  0  média=nans
+  t=  40s  req=   0  erros=  0  média=nans
+  t=  50s  req=   0  erros=  0  média=nans
+  t=  60s  req=   0  erros=  0  média=nans
+  t=  70s  req=   0  erros=  0  média=nans
+  t=  80s  req=   0  erros=  0  média=nans
+  t=  90s  req=   0  erros=  0  média=nans
+  t= 100s  req=   0  erros=  0  média=nans
+  t= 110s  req=   0  erros=  0  média=nans
+  t= 120s  req=   0  erros=  0  média=nans
+  t= 130s  req=   0  erros=  0  média=nans
+  t= 140s  req=   0  erros=  0  média=nans
+  t= 150s  req=   0  erros=  0  média=nans
+  t= 160s  req=   0  erros=  0  média=nans
+  t= 170s  req=   0  erros=  0  média=nans
+  t= 180s  req=   0  erros=  0  média=nans
+  t= 190s  req=   0  erros=  0  média=nans
+  t= 200s  req=   0  erros=  0  média=nans
+  t= 210s  req=   0  erros=  0  média=nans
+  t= 220s  req=   0  erros=  0  média=nans
+  t= 230s  req=   0  erros=  0  média=nans
+  t= 240s  req=   0  erros=  0  média=nans
+  t= 250s  req=   0  erros=  0  média=nans
+  t= 260s  req=   0  erros=  0  média=nans
+  t= 270s  req=   0  erros=  0  média=nans
+  t= 280s  req=   0  erros=  0  média=nans
+  t= 290s  req=   0  erros=  0  média=nans
+  t= 300s  req=   0  erros=  0  média=nans
+  t= 310s  req=   0  erros=  0  média=nans
+  t= 320s  req=   0  erros=  0  média=nans
+  t= 330s  req=   0  erros=  0  média=nans
+[cooldown] sem requisições
+
+1232 requisições gravadas em /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/cpu/cpu-hpa-agressivo/20261203-175611/requests.csv

@@ -1,0 +1,405 @@
+Saída: /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/memory/memory-hpa-ram/20261203-220527
+>> 1/6 Reset: removendo HPAs/VPAs e restaurando memory (2 réplicas, requests originais)
+No resources found
+No resources found
+deployment.apps/app-memory unchanged
+service/app-memory unchanged
+deployment.apps/app-memory scaled
+deployment.apps/app-memory restarted
+Waiting for deployment "app-memory" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "app-memory" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "app-memory" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "app-memory" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "app-memory" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "app-memory" rollout to finish: 1 old replicas are pending termination...
+deployment "app-memory" successfully rolled out
+>> 2/6 Aplicando política: k8s/hpa/memory-hpa-ram.yaml
+horizontalpodautoscaler.autoscaling/hpa-memory-ram created
+>> 3/6 Estado inicial
+2026-12-03T22:06:45Z
+NAME                          READY   STATUS    RESTARTS   AGE   IP             NODE       NOMINATED NODE   READINESS GATES
+app-memory-6445b4d89b-4pbxg   1/1     Running   0          75s   10.244.0.103   minikube   <none>           <none>
+app-memory-6445b4d89b-cdqsd   1/1     Running   0          63s   10.244.0.104   minikube   <none>           <none>
+NAME                          CPU_REQ   MEM_REQ   CPU_LIM   MEM_LIM
+app-memory-6445b4d89b-4pbxg   100m      256Mi     500m      1Gi
+app-memory-6445b4d89b-cdqsd   100m      256Mi     500m      1Gi
+NAME                                                 REFERENCE               TARGETS           MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/hpa-memory-ram   Deployment/app-memory   memory: 13%/60%   2         6         2          21s
+>> 4/6 Iniciando coletor de métricas (a cada 5s)
+>> 5/6 Teste de carga: low:5:60,medium:20:90,high:40:120,cooldown:0:420
+URL: http://192.168.49.2:30080/memory?size=1500
+
+=== fase 'low': 5 clientes por 60s ===
+  t=  10s  req=  71  erros=  0  média=0.633s
+  t=  20s  req=  71  erros=  0  média=0.755s
+  t=  30s  req=  98  erros=  0  média=0.514s
+  t=  40s  req=  97  erros=  0  média=0.520s
+  t=  50s  req=  86  erros=  0  média=0.561s
+  t=  60s  req=  98  erros=  0  média=0.521s
+[low] req=521 ok=521 erros=0 rps=8.68 média=0.573s p50=0.510s p95=1.281s p99=1.412s
+
+=== fase 'medium': 20 clientes por 90s ===
+  t=  10s  req=  94  erros=  0  média=1.762s
+  t=  20s  req=  85  erros=  0  média=2.377s
+  t=  30s  req= 108  erros=  0  média=2.002s
+  t=  40s  req=  99  erros=  0  média=1.980s
+  t=  50s  req=  97  erros=  0  média=2.095s
+  t=  60s  req=  94  erros=  0  média=2.060s
+  t=  70s  req= 102  erros=  0  média=1.920s
+  t=  80s  req=  62  erros=  0  média=3.231s
+  t=  90s  req=  83  erros=  0  média=2.444s
+[medium] req=819 ok=819 erros=0 rps=9.10 média=2.163s p50=2.121s p95=4.687s p99=5.551s
+
+=== fase 'high': 40 clientes por 120s ===
+  t=  10s  req=  83  erros=  0  média=4.443s
+  t=  20s  req=  94  erros=  0  média=3.845s
+  t=  30s  req= 140  erros=  0  média=3.112s
+  t=  40s  req= 142  erros=  0  média=2.616s
+  t=  50s  req= 165  erros=  0  média=2.778s
+  t=  60s  req= 153  erros=  0  média=2.387s
+  t=  70s  req= 153  erros=  0  média=2.608s
+  t=  80s  req= 150  erros=  0  média=2.909s
+  t=  90s  req= 155  erros=  0  média=2.604s
+  t= 100s  req= 158  erros=  0  média=2.483s
+  t= 110s  req= 145  erros=  0  média=2.413s
+  t= 120s  req= 151  erros=  0  média=3.015s
+[high] req=1669 ok=1669 erros=0 rps=13.91 média=2.839s p50=2.337s p95=6.632s p99=7.819s
+
+=== fase 'cooldown': 0 clientes por 420s ===
+  t=  10s  req=  40  erros=  0  média=2.565s
+  t=  20s  req=   0  erros=  0  média=nans
+  t=  30s  req=   0  erros=  0  média=nans
+  t=  40s  req=   0  erros=  0  média=nans
+  t=  50s  req=   0  erros=  0  média=nans
+  t=  60s  req=   0  erros=  0  média=nans
+  t=  70s  req=   0  erros=  0  média=nans
+  t=  80s  req=   0  erros=  0  média=nans
+  t=  90s  req=   0  erros=  0  média=nans
+  t= 100s  req=   0  erros=  0  média=nans
+  t= 110s  req=   0  erros=  0  média=nans
+  t= 120s  req=   0  erros=  0  média=nans
+  t= 130s  req=   0  erros=  0  média=nans
+  t= 140s  req=   0  erros=  0  média=nans
+  t= 150s  req=   0  erros=  0  média=nans
+  t= 160s  req=   0  erros=  0  média=nans
+  t= 170s  req=   0  erros=  0  média=nans
+  t= 180s  req=   0  erros=  0  média=nans
+  t= 190s  req=   0  erros=  0  média=nans
+  t= 200s  req=   0  erros=  0  média=nans
+  t= 210s  req=   0  erros=  0  média=nans
+  t= 220s  req=   0  erros=  0  média=nans
+  t= 230s  req=   0  erros=  0  média=nans
+  t= 240s  req=   0  erros=  0  média=nans
+  t= 250s  req=   0  erros=  0  média=nans
+  t= 260s  req=   0  erros=  0  média=nans
+  t= 270s  req=   0  erros=  0  média=nans
+  t= 280s  req=   0  erros=  0  média=nans
+  t= 290s  req=   0  erros=  0  média=nans
+  t= 300s  req=   0  erros=  0  média=nans
+  t= 310s  req=   0  erros=  0  média=nans
+  t= 320s  req=   0  erros=  0  média=nans
+  t= 330s  req=   0  erros=  0  média=nans
+  t= 340s  req=   0  erros=  0  média=nans
+  t= 350s  req=   0  erros=  0  média=nans
+  t= 360s  req=   0  erros=  0  média=nans
+  t= 370s  req=   0  erros=  0  média=nans
+  t= 380s  req=   0  erros=  0  média=nans
+  t= 390s  req=   0  erros=  0  média=nans
+  t= 400s  req=   0  erros=  0  média=nans
+  t= 410s  req=   0  erros=  0  média=nans
+  t= 420s  req=   0  erros=  0  média=nans
+[cooldown] sem requisições
+
+3074 requisições gravadas em /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/memory/memory-hpa-ram/20261203-220527/requests.csv
+>> 6/6 Estado final
+2026-12-03T22:18:16Z
+NAME                          READY   STATUS    RESTARTS   AGE   IP             NODE       NOMINATED NODE   READINESS GATES
+app-memory-6445b4d89b-4pbxg   1/1     Running   0          12m   10.244.0.103   minikube   <none>           <none>
+app-memory-6445b4d89b-cdqsd   1/1     Running   0          12m   10.244.0.104   minikube   <none>           <none>
+NAME                          CPU_REQ   MEM_REQ   CPU_LIM   MEM_LIM   RESTARTS
+app-memory-6445b4d89b-4pbxg   100m      256Mi     500m      1Gi       0
+app-memory-6445b4d89b-cdqsd   100m      256Mi     500m      1Gi       0
+NAME                                                 REFERENCE               TARGETS           MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/hpa-memory-ram   Deployment/app-memory   memory: 20%/60%   2         6         2          11m
+Concluído: /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/memory/memory-hpa-ram/20261203-220527
+Saída: /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/memory/memory-hpa-hibrido/20261203-221820
+>> 1/6 Reset: removendo HPAs/VPAs e restaurando memory (2 réplicas, requests originais)
+No resources found
+No resources found
+deployment.apps/app-memory unchanged
+service/app-memory unchanged
+deployment.apps/app-memory scaled
+deployment.apps/app-memory restarted
+Waiting for deployment "app-memory" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "app-memory" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "app-memory" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "app-memory" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "app-memory" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "app-memory" rollout to finish: 1 old replicas are pending termination...
+deployment "app-memory" successfully rolled out
+>> 2/6 Aplicando política: k8s/hpa/memory-hpa-hibrido.yaml
+horizontalpodautoscaler.autoscaling/hpa-memory-hibrido created
+>> 3/6 Estado inicial
+2026-12-03T22:19:38Z
+NAME                          READY   STATUS    RESTARTS   AGE   IP             NODE       NOMINATED NODE   READINESS GATES
+app-memory-869495d7f9-8mq5v   1/1     Running   0          76s   10.244.0.106   minikube   <none>           <none>
+app-memory-869495d7f9-r22p7   1/1     Running   0          63s   10.244.0.107   minikube   <none>           <none>
+NAME                          CPU_REQ   MEM_REQ   CPU_LIM   MEM_LIM
+app-memory-869495d7f9-8mq5v   100m      256Mi     500m      1Gi
+app-memory-869495d7f9-r22p7   100m      256Mi     500m      1Gi
+NAME                                                     REFERENCE               TARGETS                               MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/hpa-memory-hibrido   Deployment/app-memory   memory: 13%/80%, cpu: <unknown>/50%   2         8         2          22s
+>> 4/6 Iniciando coletor de métricas (a cada 5s)
+>> 5/6 Teste de carga: low:5:60,medium:20:90,high:40:120,cooldown:0:420
+URL: http://192.168.49.2:30080/memory?size=1500
+
+=== fase 'low': 5 clientes por 60s ===
+  t=  10s  req=  78  erros=  0  média=0.597s
+  t=  20s  req=  74  erros=  0  média=0.670s
+  t=  30s  req=  86  erros=  0  média=0.615s
+  t=  40s  req=  90  erros=  0  média=0.550s
+  t=  50s  req=  78  erros=  0  média=0.634s
+  t=  60s  req= 102  erros=  0  média=0.450s
+[low] req=508 ok=508 erros=0 rps=8.47 média=0.579s p50=0.503s p95=1.247s p99=1.485s
+
+=== fase 'medium': 20 clientes por 90s ===
+  t=  10s  req= 106  erros=  0  média=1.855s
+  t=  20s  req= 149  erros=  0  média=1.148s
+  t=  30s  req= 310  erros=  0  média=0.750s
+  t=  40s  req= 386  erros=  0  média=0.523s
+  t=  50s  req= 340  erros=  0  média=0.595s
+  t=  60s  req= 390  erros=  0  média=0.494s
+  t=  70s  req= 432  erros=  0  média=0.464s
+  t=  80s  req= 422  erros=  0  média=0.476s
+  t=  90s  req= 425  erros=  0  média=0.477s
+[medium] req=2955 ok=2955 erros=0 rps=32.83 média=0.607s p50=0.380s p95=1.725s p99=3.957s
+
+=== fase 'high': 40 clientes por 120s ===
+  t=  10s  req= 414  erros=  0  média=0.939s
+  t=  20s  req= 419  erros=  0  média=0.913s
+  t=  30s  req= 377  erros=  0  média=1.075s
+  t=  40s  req= 437  erros=  0  média=0.934s
+  t=  50s  req= 414  erros=  0  média=0.963s
+  t=  60s  req= 410  erros=  0  média=0.951s
+  t=  70s  req= 407  erros=  0  média=0.871s
+  t=  80s  req= 352  erros=  0  média=1.161s
+  t=  90s  req= 390  erros=  0  média=1.175s
+  t= 100s  req= 404  erros=  0  média=0.912s
+  t= 110s  req= 424  erros=  0  média=1.037s
+  t= 120s  req= 375  erros=  0  média=1.051s
+[high] req=4803 ok=4803 erros=0 rps=40.02 média=0.995s p50=0.594s p95=3.214s p99=5.057s
+
+=== fase 'cooldown': 0 clientes por 420s ===
+  t=  10s  req=  40  erros=  0  média=1.134s
+  t=  20s  req=   0  erros=  0  média=nans
+  t=  30s  req=   0  erros=  0  média=nans
+  t=  40s  req=   0  erros=  0  média=nans
+  t=  50s  req=   0  erros=  0  média=nans
+  t=  60s  req=   0  erros=  0  média=nans
+  t=  70s  req=   0  erros=  0  média=nans
+  t=  80s  req=   0  erros=  0  média=nans
+  t=  90s  req=   0  erros=  0  média=nans
+  t= 100s  req=   0  erros=  0  média=nans
+  t= 110s  req=   0  erros=  0  média=nans
+  t= 120s  req=   0  erros=  0  média=nans
+  t= 130s  req=   0  erros=  0  média=nans
+  t= 140s  req=   0  erros=  0  média=nans
+  t= 150s  req=   0  erros=  0  média=nans
+  t= 160s  req=   0  erros=  0  média=nans
+  t= 170s  req=   0  erros=  0  média=nans
+  t= 180s  req=   0  erros=  0  média=nans
+  t= 190s  req=   0  erros=  0  média=nans
+  t= 200s  req=   0  erros=  0  média=nans
+  t= 210s  req=   0  erros=  0  média=nans
+  t= 220s  req=   0  erros=  0  média=nans
+  t= 230s  req=   0  erros=  0  média=nans
+  t= 240s  req=   0  erros=  0  média=nans
+  t= 250s  req=   0  erros=  0  média=nans
+  t= 260s  req=   0  erros=  0  média=nans
+  t= 270s  req=   0  erros=  0  média=nans
+  t= 280s  req=   0  erros=  0  média=nans
+  t= 290s  req=   0  erros=  0  média=nans
+  t= 300s  req=   0  erros=  0  média=nans
+  t= 310s  req=   0  erros=  0  média=nans
+  t= 320s  req=   0  erros=  0  média=nans
+  t= 330s  req=   0  erros=  0  média=nans
+  t= 340s  req=   0  erros=  0  média=nans
+  t= 350s  req=   0  erros=  0  média=nans
+  t= 360s  req=   0  erros=  0  média=nans
+  t= 370s  req=   0  erros=  0  média=nans
+  t= 380s  req=   0  erros=  0  média=nans
+  t= 390s  req=   0  erros=  0  média=nans
+  t= 400s  req=   0  erros=  0  média=nans
+  t= 410s  req=   0  erros=  0  média=nans
+  t= 420s  req=   0  erros=  0  média=nans
+[cooldown] sem requisições
+
+8331 requisições gravadas em /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/memory/memory-hpa-hibrido/20261203-221820/requests.csv
+>> 6/6 Estado final
+2026-12-03T22:31:10Z
+NAME                          READY   STATUS    RESTARTS   AGE   IP             NODE       NOMINATED NODE   READINESS GATES
+app-memory-869495d7f9-2rz57   1/1     Running   0          10m   10.244.0.110   minikube   <none>           <none>
+app-memory-869495d7f9-4lxlx   1/1     Running   0          10m   10.244.0.111   minikube   <none>           <none>
+NAME                          CPU_REQ   MEM_REQ   CPU_LIM   MEM_LIM   RESTARTS
+app-memory-869495d7f9-2rz57   100m      256Mi     500m      1Gi       0
+app-memory-869495d7f9-4lxlx   100m      256Mi     500m      1Gi       0
+NAME                                                     REFERENCE               TARGETS                        MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/hpa-memory-hibrido   Deployment/app-memory   memory: 16%/80%, cpu: 5%/50%   2         8         2          11m
+Concluído: /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/memory/memory-hpa-hibrido/20261203-221820
+Saída: /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/memory/memory-vpa-auto/20261203-223114
+>> 1/6 Reset: removendo HPAs/VPAs e restaurando memory (2 réplicas, requests originais)
+No resources found
+No resources found
+deployment.apps/app-memory unchanged
+service/app-memory unchanged
+deployment.apps/app-memory scaled
+deployment.apps/app-memory restarted
+Waiting for deployment "app-memory" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "app-memory" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "app-memory" rollout to finish: 1 out of 2 new replicas have been updated...
+Waiting for deployment "app-memory" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "app-memory" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "app-memory" rollout to finish: 1 old replicas are pending termination...
+deployment "app-memory" successfully rolled out
+>> 2a/6 Reiniciando o vpa-recommender para zerar o histórico
+deployment.apps/vpa-recommender restarted
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+Waiting for deployment "vpa-recommender" rollout to finish: 1 old replicas are pending termination...
+deployment "vpa-recommender" successfully rolled out
+>> 2/6 Aplicando política: k8s/vpa/memory-vpa-auto.yaml
+Warning: spec.updatePolicy: "Auto" mode is deprecated and will be removed in a future API version. Use explicit update modes like: [InPlace InPlaceOrRecreate Initial Off Recreate]. See https://github.com/kubernetes/autoscaler/issues/8424 for more details.
+verticalpodautoscaler.autoscaling.k8s.io/vpa-memory-auto created
+>> 3/6 Estado inicial
+2026-12-03T22:32:35Z
+NAME                         READY   STATUS    RESTARTS   AGE   IP             NODE       NOMINATED NODE   READINESS GATES
+app-memory-c5fbc4559-hqjxs   1/1     Running   0          67s   10.244.0.115   minikube   <none>           <none>
+app-memory-c5fbc4559-m8qqg   1/1     Running   0          80s   10.244.0.114   minikube   <none>           <none>
+NAME                         CPU_REQ   MEM_REQ   CPU_LIM   MEM_LIM
+app-memory-c5fbc4559-hqjxs   100m      256Mi     500m      1Gi
+app-memory-c5fbc4559-m8qqg   100m      256Mi     500m      1Gi
+NAME                                                       MODE   CPU   MEM   PROVIDED   AGE
+verticalpodautoscaler.autoscaling.k8s.io/vpa-memory-auto   Auto                          22s
+>> 4/6 Iniciando coletor de métricas (a cada 5s)
+>> 5a/6 Aquecimento de 600s (carga média, NÃO entra nos resultados)
+URL: http://192.168.49.2:30080/memory?size=1500
+
+=== fase 'warmup': 20 clientes por 600s ===
+  t=  10s  req=  83  erros=  0  média=1.945s
+  t=  20s  req=  89  erros=  0  média=2.273s
+  t=  30s  req=  89  erros=  0  média=2.108s
+  t=  40s  req=  97  erros=  0  média=2.356s
+  t=  50s  req=  83  erros=  0  média=1.888s
+  t=  60s  req=  91  erros=  0  média=2.533s
+  t=  70s  req= 107  erros=  0  média=1.965s
+  t=  80s  req=  49  erros=  0  média=3.353s
+  t=  90s  req= 100  erros=  0  média=2.326s
+  t= 100s  req=  80  erros=  0  média=2.393s
+  t= 110s  req=  93  erros=  0  média=2.163s
+  t= 120s  req=  97  erros=  0  média=2.135s
+  t= 130s  req=  86  erros=  0  média=1.955s
+  t= 140s  req=  94  erros=  0  média=2.416s
+  t= 150s  req=  95  erros=  0  média=1.992s
+  t= 160s  req=  82  erros=  0  média=2.571s
+  t= 170s  req=  55  erros=  2  média=3.420s
+  t= 180s  req=  76  erros=  0  média=2.568s
+  t= 190s  req= 113  erros=  0  média=1.976s
+  t= 200s  req=  76  erros=  0  média=2.251s
+  t= 210s  req=  73  erros=  0  média=2.385s
+  t= 220s  req=  88  erros=  0  média=2.541s
+  t= 230s  req= 112  erros=  4  média=2.276s
+  t= 240s  req= 168  erros=  0  média=1.213s
+  t= 250s  req= 194  erros=  0  média=1.003s
+  t= 260s  req= 213  erros=  0  média=0.970s
+  t= 270s  req= 206  erros=  0  média=0.939s
+  t= 280s  req= 184  erros=  0  média=0.979s
+  t= 290s  req= 224  erros=  0  média=0.993s
+  t= 300s  req= 205  erros=  0  média=0.967s
+  t= 310s  req= 232  erros=  0  média=0.848s
+  t= 320s  req= 222  erros=  0  média=0.944s
+  t= 330s  req= 202  erros=  0  média=0.934s
+  t= 340s  req= 212  erros=  0  média=0.935s
+  t= 350s  req= 231  erros=  0  média=0.905s
+  t= 360s  req= 215  erros=  0  média=0.927s
+  t= 370s  req= 202  erros=  0  média=0.933s
+  t= 380s  req= 214  erros=  0  média=1.009s
+  t= 390s  req= 207  erros=  0  média=0.953s
+  t= 400s  req= 174  erros=  0  média=1.038s
+  t= 410s  req= 208  erros=  0  média=1.089s
+  t= 420s  req= 209  erros=  0  média=0.916s
+  t= 430s  req= 226  erros=  0  média=0.914s
+  t= 440s  req= 216  erros=  0  média=0.872s
+  t= 450s  req= 218  erros=  0  média=0.937s
+  t= 460s  req= 214  erros=  0  média=0.915s
+  t= 470s  req= 179  erros=  0  média=1.186s
+  t= 480s  req= 198  erros=  0  média=0.999s
+  t= 490s  req= 193  erros=  0  média=1.007s
+  t= 500s  req= 164  erros=  0  média=1.173s
+  t= 510s  req= 200  erros=  0  média=1.036s
+  t= 520s  req= 227  erros=  0  média=0.904s
+  t= 530s  req= 105  erros=  0  média=1.671s
+  t= 540s  req= 141  erros=  0  média=1.573s
+  t= 550s  req= 215  erros=  0  média=0.949s
+  t= 560s  req= 228  erros=  0  média=0.875s
+  t= 570s  req= 208  erros=  0  média=0.913s
+  t= 580s  req= 226  erros=  0  média=0.910s
+  t= 590s  req= 103  erros=  0  média=1.740s
+  t= 600s  req= 139  erros=  0  média=1.548s
+[warmup] req=9330 ok=9324 erros=6 rps=15.54 média=1.285s p50=1.036s p95=3.537s p99=5.256s
+
+9350 requisições gravadas em /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/memory/memory-vpa-auto/20261203-223114/warmup_requests.csv
+NAME              MODE   CPU   MEM         PROVIDED   AGE   MINREPLICAS   OOMSECONDS
+vpa-memory-auto   Auto   1     323522422   True       10m                 
+NAME                         CPU_REQ   MEM_REQ
+app-memory-c5fbc4559-fhlsl   1         323522422
+app-memory-c5fbc4559-xtq8f   1         323522422
+>> 5/6 Teste de carga: low:5:60,medium:20:90,high:40:120
+URL: http://192.168.49.2:30080/memory?size=1500
+
+=== fase 'low': 5 clientes por 60s ===
+  t=  10s  req= 180  erros=  0  média=0.269s
+  t=  20s  req= 217  erros=  0  média=0.236s
+  t=  30s  req= 215  erros=  0  média=0.232s
+  t=  40s  req= 208  erros=  0  média=0.238s
+  t=  50s  req= 197  erros=  0  média=0.255s
+  t=  60s  req= 224  erros=  0  média=0.222s
+[low] req=1241 ok=1241 erros=0 rps=20.68 média=0.241s p50=0.218s p95=0.494s p99=0.562s
+
+=== fase 'medium': 20 clientes por 90s ===
+  t=  10s  req= 172  erros=  0  média=1.116s
+  t=  20s  req= 206  erros=  0  média=0.975s
+  t=  30s  req= 205  erros=  0  média=0.970s
+  t=  40s  req= 172  erros=  0  média=1.129s
+  t=  50s  req= 211  erros=  0  média=1.005s
+  t=  60s  req= 209  erros=  0  média=0.928s
+  t=  70s  req= 192  erros=  0  média=1.040s
+  t=  80s  req= 201  erros=  0  média=1.011s
+  t=  90s  req= 213  erros=  0  média=0.919s
+[medium] req=1776 ok=1776 erros=0 rps=19.73 média=1.007s p50=0.909s p95=2.111s p99=2.455s
+
+=== fase 'high': 40 clientes por 120s ===
+  t=  10s  req= 215  erros=  0  média=1.748s
+  t=  20s  req= 190  erros=  0  média=1.999s
+  t=  30s  req= 233  erros=  0  média=1.913s
+  t=  40s  req= 196  erros=  0  média=1.895s
+  t=  50s  req= 195  erros=  0  média=1.887s
+  t=  60s  req= 203  erros=  0  média=1.974s
+  t=  70s  req= 184  erros=  0  média=2.340s
+  t=  80s  req= 233  erros=  0  média=1.772s
+  t=  90s  req= 221  erros=  0  média=1.948s
+  t= 100s  req= 194  erros=  0  média=1.774s
+  t= 110s  req= 216  erros=  0  média=1.729s
+  t= 120s  req= 202  erros=  0  média=2.130s
+[high] req=2462 ok=2462 erros=0 rps=20.52 média=1.925s p50=1.890s p95=3.992s p99=4.547s
+
+5544 requisições gravadas em /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/memory/memory-vpa-auto/20261203-223114/requests.csv
+>> 6/6 Estado final
+2026-12-03T22:47:10Z
+NAME                         READY   STATUS    RESTARTS   AGE     IP             NODE       NOMINATED NODE   READINESS GATES
+app-memory-c5fbc4559-fhlsl   1/1     Running   0          4m54s   10.244.0.120   minikube   <none>           <none>
+app-memory-c5fbc4559-xtq8f   1/1     Running   0          5m54s   10.244.0.119   minikube   <none>           <none>
+NAME                         CPU_REQ   MEM_REQ     CPU_LIM   MEM_LIM      RESTARTS
+app-memory-c5fbc4559-fhlsl   1         323522422   5         1294089688   0
+app-memory-c5fbc4559-xtq8f   1         323522422   5         1294089688   0
+NAME                                                       MODE   CPU   MEM         PROVIDED   AGE
+verticalpodautoscaler.autoscaling.k8s.io/vpa-memory-auto   Auto   1     323522422   True       14m
+Concluído: /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/memory/memory-vpa-auto/20261203-223114

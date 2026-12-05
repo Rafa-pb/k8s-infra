@@ -1,0 +1,5 @@
+NAME          MODE   CPU    MEM     PROVIDED   AGE   MINREPLICAS   OOMSECONDS
+vpa-io-auto   Auto   126m   250Mi   True       10m                 
+NAME       CPU_REQ   MEM_REQ
+app-io-0   109m      250Mi
+app-io-1   100m      250Mi

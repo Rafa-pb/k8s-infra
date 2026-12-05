@@ -1,0 +1,23 @@
+Name:                                                     hpa-memory-ram
+Namespace:                                                default
+Labels:                                                   <none>
+Annotations:                                              <none>
+CreationTimestamp:                                        Thu, 03 Dec 2026 19:55:44 +0000
+Reference:                                                Deployment/app-memory
+Metrics:                                                  ( current / target )
+  resource memory on pods  (as a percentage of request):  19% (51642Ki) / 60%
+Min replicas:                                             2
+Max replicas:                                             6
+Deployment pods:                                          2 current / 2 desired
+Conditions:
+  Type            Status  Reason            Message
+  ----            ------  ------            -------
+  AbleToScale     True    ReadyForNewScale  recommended size matches current size
+  ScalingActive   True    ValidMetricFound  the HPA was able to successfully calculate a replica count from memory resource utilization (percentage of request)
+  ScalingLimited  True    TooFewReplicas    the desired replica count is less than the minimum replica count
+  ScaledToZero    False   NotScaledToZero   the HPA controller did not scale the workload to zero
+Events:
+  Type    Reason             Age   From                       Message
+  ----    ------             ----  ----                       -------
+  Normal  SuccessfulRescale  9m9s  horizontal-pod-autoscaler  New size: 3; reason: memory resource utilization (percentage of request) above target
+  Normal  SuccessfulRescale  83s   horizontal-pod-autoscaler  New size: 2; reason: All metrics below target

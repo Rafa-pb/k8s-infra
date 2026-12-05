@@ -1,0 +1,7 @@
+2026-12-03T17:44:44Z
+NAME                       READY   STATUS    RESTARTS   AGE     IP            NODE       NOMINATED NODE   READINESS GATES
+app-cpu-7b8588d74d-ppn6w   1/1     Running   0          5m30s   10.244.0.22   minikube   <none>           <none>
+app-cpu-7b8588d74d-trrqh   1/1     Running   0          5m42s   10.244.0.21   minikube   <none>           <none>
+NAME                       CPU_REQ   MEM_REQ   CPU_LIM   MEM_LIM   RESTARTS
+app-cpu-7b8588d74d-ppn6w   250m      64Mi      1         256Mi     0
+app-cpu-7b8588d74d-trrqh   250m      64Mi      1         256Mi     0

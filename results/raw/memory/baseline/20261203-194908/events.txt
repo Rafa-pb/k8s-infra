@@ -1,0 +1,164 @@
+LAST SEEN   TYPE      REASON                         OBJECT                                      MESSAGE
+59m         Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/hpa-cpu-agressivo   invalid metrics (1 invalid out of 1), first error is: failed to get cpu resource metric value: failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+59m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/hpa-cpu-agressivo   failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+59m         Normal    Scheduled                      pod/app-cpu-ccb97fff4-fp5zl                 Successfully assigned default/app-cpu-ccb97fff4-fp5zl to minikube
+59m         Normal    SuccessfulCreate               replicaset/app-cpu-ccb97fff4                Created pod: app-cpu-ccb97fff4-fp5zl
+59m         Normal    SuccessfulCreate               replicaset/app-cpu-ccb97fff4                Created pod: app-cpu-ccb97fff4-dqd99
+59m         Normal    SuccessfulRescale              horizontalpodautoscaler/hpa-cpu-agressivo   New size: 4; reason: cpu resource utilization (percentage of request) above target
+59m         Normal    Scheduled                      pod/app-cpu-ccb97fff4-dqd99                 Successfully assigned default/app-cpu-ccb97fff4-dqd99 to minikube
+59m         Normal    Created                        pod/app-cpu-ccb97fff4-dqd99                 Container created
+59m         Normal    Pulled                         pod/app-cpu-ccb97fff4-fp5zl                 Container image "app-cpu:1.0" already present on machine and can be accessed by the pod
+59m         Normal    Pulled                         pod/app-cpu-ccb97fff4-dqd99                 Container image "app-cpu:1.0" already present on machine and can be accessed by the pod
+59m         Normal    Created                        pod/app-cpu-ccb97fff4-fp5zl                 Container created
+59m         Normal    Started                        pod/app-cpu-ccb97fff4-dqd99                 Container started
+59m         Normal    Started                        pod/app-cpu-ccb97fff4-fp5zl                 Container started
+58m         Normal    Scheduled                      pod/app-cpu-ccb97fff4-rxvvm                 Successfully assigned default/app-cpu-ccb97fff4-rxvvm to minikube
+58m         Normal    Scheduled                      pod/app-cpu-ccb97fff4-9k5vh                 Successfully assigned default/app-cpu-ccb97fff4-9k5vh to minikube
+58m         Normal    SuccessfulCreate               replicaset/app-cpu-ccb97fff4                Created pod: app-cpu-ccb97fff4-rxvvm
+58m         Normal    SuccessfulCreate               replicaset/app-cpu-ccb97fff4                Created pod: app-cpu-ccb97fff4-zr82p
+58m         Normal    SuccessfulCreate               replicaset/app-cpu-ccb97fff4                Created pod: app-cpu-ccb97fff4-9k5vh
+58m         Normal    SuccessfulCreate               replicaset/app-cpu-ccb97fff4                Created pod: app-cpu-ccb97fff4-t6chq
+58m         Normal    SuccessfulRescale              horizontalpodautoscaler/hpa-cpu-agressivo   New size: 8; reason: cpu resource utilization (percentage of request) above target
+58m         Normal    Scheduled                      pod/app-cpu-ccb97fff4-zr82p                 Successfully assigned default/app-cpu-ccb97fff4-zr82p to minikube
+58m         Normal    Scheduled                      pod/app-cpu-ccb97fff4-t6chq                 Successfully assigned default/app-cpu-ccb97fff4-t6chq to minikube
+58m         Normal    Pulled                         pod/app-cpu-ccb97fff4-t6chq                 Container image "app-cpu:1.0" already present on machine and can be accessed by the pod
+58m         Normal    Pulled                         pod/app-cpu-ccb97fff4-9k5vh                 Container image "app-cpu:1.0" already present on machine and can be accessed by the pod
+58m         Normal    Created                        pod/app-cpu-ccb97fff4-t6chq                 Container created
+58m         Normal    Started                        pod/app-cpu-ccb97fff4-rxvvm                 Container started
+58m         Normal    Pulled                         pod/app-cpu-ccb97fff4-zr82p                 Container image "app-cpu:1.0" already present on machine and can be accessed by the pod
+58m         Normal    Started                        pod/app-cpu-ccb97fff4-zr82p                 Container started
+58m         Normal    Started                        pod/app-cpu-ccb97fff4-9k5vh                 Container started
+58m         Normal    Created                        pod/app-cpu-ccb97fff4-9k5vh                 Container created
+58m         Normal    Started                        pod/app-cpu-ccb97fff4-t6chq                 Container started
+58m         Normal    Pulled                         pod/app-cpu-ccb97fff4-rxvvm                 Container image "app-cpu:1.0" already present on machine and can be accessed by the pod
+58m         Normal    Created                        pod/app-cpu-ccb97fff4-zr82p                 Container created
+58m         Normal    Created                        pod/app-cpu-ccb97fff4-rxvvm                 Container created
+49m         Normal    SuccessfulRescale              horizontalpodautoscaler/hpa-cpu-agressivo   New size: 3; reason: All metrics below target
+49m         Normal    Killing                        pod/app-cpu-ccb97fff4-fp5zl                 Stopping container app
+49m         Normal    SuccessfulDelete               replicaset/app-cpu-ccb97fff4                Deleted pod: app-cpu-ccb97fff4-t6chq
+49m         Normal    SuccessfulDelete               replicaset/app-cpu-ccb97fff4                Deleted pod: app-cpu-ccb97fff4-dqd99
+49m         Normal    SuccessfulDelete               replicaset/app-cpu-ccb97fff4                Deleted pod: app-cpu-ccb97fff4-q2fq7
+49m         Normal    SuccessfulDelete               replicaset/app-cpu-ccb97fff4                Deleted pod: app-cpu-ccb97fff4-zlq7w
+49m         Normal    Killing                        pod/app-cpu-ccb97fff4-zlq7w                 Stopping container app
+49m         Normal    Killing                        pod/app-cpu-ccb97fff4-t6chq                 Stopping container app
+49m         Normal    Killing                        pod/app-cpu-ccb97fff4-dqd99                 Stopping container app
+49m         Normal    SuccessfulDelete               replicaset/app-cpu-ccb97fff4                Deleted pod: app-cpu-ccb97fff4-fp5zl
+49m         Normal    Killing                        pod/app-cpu-ccb97fff4-q2fq7                 Stopping container app
+49m         Warning   Unhealthy                      pod/app-cpu-ccb97fff4-t6chq                 Readiness probe failed: Get "http://10.244.0.49:8080/": dial tcp 10.244.0.49:8080: connect: connection refused
+43m         Normal    Killing                        pod/app-cpu-ccb97fff4-9k5vh                 Stopping container app
+43m         Normal    SuccessfulDelete               replicaset/app-cpu-ccb97fff4                Deleted pod: app-cpu-ccb97fff4-9k5vh
+43m         Normal    SuccessfulCreate               replicaset/app-cpu-7d95d768cb               Created pod: app-cpu-7d95d768cb-98wzd
+43m         Normal    Scheduled                      pod/app-cpu-7d95d768cb-98wzd                Successfully assigned default/app-cpu-7d95d768cb-98wzd to minikube
+43m         Normal    ScalingReplicaSet              deployment/app-cpu                          (combined from similar events): Scaled up replica set app-cpu-7d95d768cb from 0 to 1
+43m         Normal    Pulled                         pod/app-cpu-7d95d768cb-98wzd                Container image "app-cpu:1.0" already present on machine and can be accessed by the pod
+43m         Normal    Created                        pod/app-cpu-7d95d768cb-98wzd                Container created
+43m         Normal    Started                        pod/app-cpu-7d95d768cb-98wzd                Container started
+42m         Normal    SuccessfulCreate               replicaset/app-cpu-7d95d768cb               Created pod: app-cpu-7d95d768cb-msbnv
+42m         Normal    Killing                        pod/app-cpu-ccb97fff4-zr82p                 Stopping container app
+42m         Normal    SuccessfulDelete               replicaset/app-cpu-ccb97fff4                Deleted pod: app-cpu-ccb97fff4-zr82p
+42m         Normal    Scheduled                      pod/app-cpu-7d95d768cb-msbnv                Successfully assigned default/app-cpu-7d95d768cb-msbnv to minikube
+42m         Normal    Created                        pod/app-cpu-7d95d768cb-msbnv                Container created
+42m         Normal    Started                        pod/app-cpu-7d95d768cb-msbnv                Container started
+42m         Normal    Pulled                         pod/app-cpu-7d95d768cb-msbnv                Container image "app-cpu:1.0" already present on machine and can be accessed by the pod
+42m         Normal    SuccessfulDelete               replicaset/app-cpu-ccb97fff4                Deleted pod: app-cpu-ccb97fff4-rxvvm
+42m         Normal    Killing                        pod/app-cpu-ccb97fff4-rxvvm                 Stopping container app
+32m         Warning   Unhealthy                      pod/app-cpu-7d95d768cb-98wzd                Readiness probe failed: Get "http://10.244.0.53:8080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+32m         Warning   Unhealthy                      pod/app-cpu-7d95d768cb-98wzd                Liveness probe failed: Get "http://10.244.0.53:8080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+31m         Normal    Scheduled                      pod/app-cpu-7cf64d4659-8m2zk                Successfully assigned default/app-cpu-7cf64d4659-8m2zk to minikube
+31m         Normal    ScalingReplicaSet              deployment/app-cpu                          Scaled up replica set app-cpu-7cf64d4659 from 0 to 1
+31m         Normal    SuccessfulCreate               replicaset/app-cpu-7cf64d4659               Created pod: app-cpu-7cf64d4659-8m2zk
+31m         Normal    Started                        pod/app-cpu-7cf64d4659-8m2zk                Container started
+31m         Normal    Pulled                         pod/app-cpu-7cf64d4659-8m2zk                Container image "app-cpu:1.0" already present on machine and can be accessed by the pod
+31m         Normal    Created                        pod/app-cpu-7cf64d4659-8m2zk                Container created
+31m         Normal    Scheduled                      pod/app-cpu-7cf64d4659-wj9pm                Successfully assigned default/app-cpu-7cf64d4659-wj9pm to minikube
+31m         Normal    SuccessfulDelete               replicaset/app-cpu-7d95d768cb               Deleted pod: app-cpu-7d95d768cb-msbnv
+31m         Normal    Killing                        pod/app-cpu-7d95d768cb-msbnv                Stopping container app
+31m         Normal    ScalingReplicaSet              deployment/app-cpu                          Scaled down replica set app-cpu-7d95d768cb from 2 to 1
+31m         Normal    SuccessfulCreate               replicaset/app-cpu-7cf64d4659               Created pod: app-cpu-7cf64d4659-wj9pm
+31m         Normal    ScalingReplicaSet              deployment/app-cpu                          Scaled up replica set app-cpu-7cf64d4659 from 1 to 2
+31m         Normal    Started                        pod/app-cpu-7cf64d4659-wj9pm                Container started
+31m         Normal    Created                        pod/app-cpu-7cf64d4659-wj9pm                Container created
+31m         Normal    Pulled                         pod/app-cpu-7cf64d4659-wj9pm                Container image "app-cpu:1.0" already present on machine and can be accessed by the pod
+31m         Normal    SuccessfulDelete               replicaset/app-cpu-7d95d768cb               Deleted pod: app-cpu-7d95d768cb-98wzd
+31m         Normal    Killing                        pod/app-cpu-7d95d768cb-98wzd                Stopping container app
+29m         Normal    Killing                        pod/app-cpu-7cf64d4659-8m2zk                Stopping container app
+29m         Normal    SuccessfulCreate               replicaset/app-cpu-7cf64d4659               Created pod: app-cpu-7cf64d4659-hszzt
+29m         Normal    EvictedPod                     verticalpodautoscaler/vpa-cpu-auto          VPA Updater evicted Pod app-cpu-7cf64d4659-8m2zk to apply resource recommendation.
+29m         Normal    EvictedByVPA                   pod/app-cpu-7cf64d4659-8m2zk                Pod was evicted by VPA Updater to apply resource recommendation.
+29m         Normal    Scheduled                      pod/app-cpu-7cf64d4659-hszzt                Successfully assigned default/app-cpu-7cf64d4659-hszzt to minikube
+29m         Normal    Created                        pod/app-cpu-7cf64d4659-hszzt                Container created
+29m         Normal    Pulled                         pod/app-cpu-7cf64d4659-hszzt                Container image "app-cpu:1.0" already present on machine and can be accessed by the pod
+29m         Normal    Started                        pod/app-cpu-7cf64d4659-hszzt                Container started
+28m         Normal    EvictedByVPA                   pod/app-cpu-7cf64d4659-wj9pm                Pod was evicted by VPA Updater to apply resource recommendation.
+28m         Normal    Killing                        pod/app-cpu-7cf64d4659-wj9pm                Stopping container app
+28m         Normal    SuccessfulCreate               replicaset/app-cpu-7cf64d4659               Created pod: app-cpu-7cf64d4659-cc2xc
+28m         Normal    EvictedPod                     verticalpodautoscaler/vpa-cpu-auto          VPA Updater evicted Pod app-cpu-7cf64d4659-wj9pm to apply resource recommendation.
+28m         Normal    Scheduled                      pod/app-cpu-7cf64d4659-cc2xc                Successfully assigned default/app-cpu-7cf64d4659-cc2xc to minikube
+28m         Normal    Created                        pod/app-cpu-7cf64d4659-cc2xc                Container created
+28m         Normal    Pulled                         pod/app-cpu-7cf64d4659-cc2xc                Container image "app-cpu:1.0" already present on machine and can be accessed by the pod
+28m         Normal    Started                        pod/app-cpu-7cf64d4659-cc2xc                Container started
+27m         Warning   Unhealthy                      pod/app-cpu-7cf64d4659-hszzt                Readiness probe failed: Get "http://10.244.0.59:8080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+27m         Normal    Scheduled                      pod/app-cpu-7cf64d4659-lj46l                Successfully assigned default/app-cpu-7cf64d4659-lj46l to minikube
+27m         Normal    EvictedPod                     verticalpodautoscaler/vpa-cpu-auto          VPA Updater evicted Pod app-cpu-7cf64d4659-hszzt to apply resource recommendation.
+27m         Normal    EvictedByVPA                   pod/app-cpu-7cf64d4659-hszzt                Pod was evicted by VPA Updater to apply resource recommendation.
+27m         Normal    Killing                        pod/app-cpu-7cf64d4659-hszzt                Stopping container app
+27m         Normal    SuccessfulCreate               replicaset/app-cpu-7cf64d4659               Created pod: app-cpu-7cf64d4659-lj46l
+27m         Normal    Pulled                         pod/app-cpu-7cf64d4659-lj46l                Container image "app-cpu:1.0" already present on machine and can be accessed by the pod
+27m         Normal    Started                        pod/app-cpu-7cf64d4659-lj46l                Container started
+27m         Normal    Created                        pod/app-cpu-7cf64d4659-lj46l                Container created
+27m         Warning   Unhealthy                      pod/app-cpu-7cf64d4659-hszzt                Readiness probe failed: Get "http://10.244.0.59:8080/": dial tcp 10.244.0.59:8080: connect: connection refused
+16m         Warning   Unhealthy                      pod/app-cpu-7cf64d4659-cc2xc                Readiness probe failed: Get "http://10.244.0.60:8080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+12m         Normal    Scheduled                      pod/app-memory-7bd67f97b4-5jpcv             Successfully assigned default/app-memory-7bd67f97b4-5jpcv to minikube
+12m         Normal    ScalingReplicaSet              deployment/app-memory                       Scaled up replica set app-memory-7bd67f97b4 from 0 to 1
+12m         Normal    SuccessfulCreate               replicaset/app-memory-7bd67f97b4            Created pod: app-memory-7bd67f97b4-5jpcv
+12m         Normal    Created                        pod/app-memory-7bd67f97b4-5jpcv             Container created
+12m         Normal    Pulled                         pod/app-memory-7bd67f97b4-5jpcv             Container image "app-memory:1.0" already present on machine and can be accessed by the pod
+12m         Normal    Started                        pod/app-memory-7bd67f97b4-5jpcv             Container started
+12m         Warning   FailedScheduling               pod/app-memory-7bd67f97b4-n5n7h             0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+12m         Normal    ScalingReplicaSet              deployment/app-memory                       Scaled up replica set app-memory-7bd67f97b4 from 1 to 2
+12m         Normal    SuccessfulDelete               replicaset/app-memory-54b86c5847            Deleted pod: app-memory-54b86c5847-8hbwd
+12m         Normal    SuccessfulCreate               replicaset/app-memory-7bd67f97b4            Created pod: app-memory-7bd67f97b4-n5n7h
+12m         Normal    Killing                        pod/app-memory-54b86c5847-8hbwd             Stopping container app
+12m         Normal    ScalingReplicaSet              deployment/app-memory                       Scaled down replica set app-memory-54b86c5847 from 2 to 1
+12m         Normal    Scheduled                      pod/app-memory-7bd67f97b4-n5n7h             Successfully assigned default/app-memory-7bd67f97b4-n5n7h to minikube
+12m         Normal    Pulled                         pod/app-memory-7bd67f97b4-n5n7h             Container image "app-memory:1.0" already present on machine and can be accessed by the pod
+12m         Normal    Created                        pod/app-memory-7bd67f97b4-n5n7h             Container created
+12m         Normal    Started                        pod/app-memory-7bd67f97b4-n5n7h             Container started
+12m         Normal    Killing                        pod/app-memory-54b86c5847-ckhgc             Stopping container app
+12m         Normal    ScalingReplicaSet              deployment/app-memory                       Scaled down replica set app-memory-54b86c5847 from 1 to 0
+12m         Normal    SuccessfulDelete               replicaset/app-memory-54b86c5847            Deleted pod: app-memory-54b86c5847-ckhgc
+9m33s       Normal    SuccessfulDelete               statefulset/app-io                          Delete Pod app-io-1 in StatefulSet app-io successful
+9m33s       Normal    Killing                        pod/app-io-1                                Stopping container app
+9m31s       Normal    SuccessfulCreate               statefulset/app-io                          Create Pod app-io-1 in StatefulSet app-io successful
+9m31s       Normal    Scheduled                      pod/app-io-1                                Successfully assigned default/app-io-1 to minikube
+9m30s       Normal    Created                        pod/app-io-1                                Container created
+9m30s       Normal    Started                        pod/app-io-1                                Container started
+9m30s       Normal    Pulled                         pod/app-io-1                                Container image "app-io:1.0" already present on machine and can be accessed by the pod
+9m19s       Normal    Killing                        pod/app-io-0                                Stopping container app
+9m19s       Normal    SuccessfulDelete               statefulset/app-io                          Delete Pod app-io-0 in StatefulSet app-io successful
+9m18s       Normal    SuccessfulCreate               statefulset/app-io                          Create Pod app-io-0 in StatefulSet app-io successful
+9m17s       Normal    Scheduled                      pod/app-io-0                                Successfully assigned default/app-io-0 to minikube
+9m16s       Normal    Created                        pod/app-io-0                                Container created
+9m16s       Normal    Started                        pod/app-io-0                                Container started
+9m16s       Normal    Pulled                         pod/app-io-0                                Container image "app-io:1.0" already present on machine and can be accessed by the pod
+5m34s       Normal    Scheduled                      pod/app-memory-7dcb4b4477-92ljn             Successfully assigned default/app-memory-7dcb4b4477-92ljn to minikube
+5m34s       Normal    ScalingReplicaSet              deployment/app-memory                       Scaled up replica set app-memory-7dcb4b4477 from 0 to 1
+5m34s       Normal    SuccessfulCreate               replicaset/app-memory-7dcb4b4477            Created pod: app-memory-7dcb4b4477-92ljn
+5m33s       Normal    Pulled                         pod/app-memory-7dcb4b4477-92ljn             Container image "app-memory:1.0" already present on machine and can be accessed by the pod
+5m33s       Normal    Created                        pod/app-memory-7dcb4b4477-92ljn             Container created
+5m32s       Normal    Started                        pod/app-memory-7dcb4b4477-92ljn             Container started
+5m21s       Normal    Killing                        pod/app-memory-7bd67f97b4-5jpcv             Stopping container app
+5m21s       Normal    SuccessfulCreate               replicaset/app-memory-7dcb4b4477            Created pod: app-memory-7dcb4b4477-8p6fc
+5m21s       Normal    SuccessfulDelete               replicaset/app-memory-7bd67f97b4            Deleted pod: app-memory-7bd67f97b4-5jpcv
+5m21s       Normal    ScalingReplicaSet              deployment/app-memory                       Scaled down replica set app-memory-7bd67f97b4 from 2 to 1
+5m21s       Normal    ScalingReplicaSet              deployment/app-memory                       Scaled up replica set app-memory-7dcb4b4477 from 1 to 2
+5m21s       Warning   FailedScheduling               pod/app-memory-7dcb4b4477-8p6fc             0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.
+5m20s       Normal    Scheduled                      pod/app-memory-7dcb4b4477-8p6fc             Successfully assigned default/app-memory-7dcb4b4477-8p6fc to minikube
+5m19s       Normal    Pulled                         pod/app-memory-7dcb4b4477-8p6fc             Container image "app-memory:1.0" already present on machine and can be accessed by the pod
+5m19s       Normal    Started                        pod/app-memory-7dcb4b4477-8p6fc             Container started
+5m19s       Normal    Created                        pod/app-memory-7dcb4b4477-8p6fc             Container created
+5m8s        Normal    Killing                        pod/app-memory-7bd67f97b4-n5n7h             Stopping container app
+5m8s        Normal    ScalingReplicaSet              deployment/app-memory                       Scaled down replica set app-memory-7bd67f97b4 from 1 to 0
+5m8s        Normal    SuccessfulDelete               replicaset/app-memory-7bd67f97b4            Deleted pod: app-memory-7bd67f97b4-n5n7h
+62s         Warning   Unhealthy                      pod/app-memory-7dcb4b4477-92ljn             Readiness probe failed: Get "http://10.244.0.66:8080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+3s          Warning   Unhealthy                      pod/app-memory-7dcb4b4477-8p6fc             Readiness probe failed: Get "http://10.244.0.67:8080/": context deadline exceeded (Client.Timeout exceeded while awaiting headers)

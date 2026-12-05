@@ -1,0 +1,9 @@
+2026-12-03T17:46:06Z
+NAME                       READY   STATUS    RESTARTS   AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+app-cpu-59ffc96768-p6xnt   1/1     Running   0          64s   10.244.0.24   minikube   <none>           <none>
+app-cpu-59ffc96768-zdk2c   1/1     Running   0          77s   10.244.0.23   minikube   <none>           <none>
+NAME                       CPU_REQ   MEM_REQ   CPU_LIM   MEM_LIM
+app-cpu-59ffc96768-p6xnt   250m      64Mi      1         256Mi
+app-cpu-59ffc96768-zdk2c   250m      64Mi      1         256Mi
+NAME                                                      REFERENCE            TARGETS              MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/hpa-cpu-conservador   Deployment/app-cpu   cpu: <unknown>/80%   2         4         2          22s

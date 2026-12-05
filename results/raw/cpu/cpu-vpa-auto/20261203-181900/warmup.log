@@ -1,0 +1,66 @@
+URL: http://192.168.49.2:30080/cpu?n=3000000
+
+=== fase 'warmup': 20 clientes por 600s ===
+  t=  10s  req=  20  erros=  0  média=5.005s
+  t=  20s  req=  24  erros=  0  média=6.675s
+  t=  30s  req=  31  erros=  0  média=8.063s
+  t=  40s  req=  25  erros=  0  média=8.067s
+  t=  50s  req=  29  erros=  0  média=7.190s
+  t=  60s  req=  27  erros=  0  média=6.301s
+  t=  70s  req=  13  erros=  0  média=11.826s
+  t=  80s  req=  23  erros=  0  média=11.833s
+  t=  90s  req=  24  erros=  0  média=6.491s
+  t= 100s  req=   6  erros=  0  média=6.812s
+  t= 110s  req=   9  erros=  0  média=14.802s
+  t= 120s  req=   4  erros=  0  média=32.584s
+  t= 130s  req=   7  erros=  0  média=38.294s
+  t= 140s  req=   4  erros=  0  média=29.938s
+  t= 150s  req=  10  erros=  0  média=29.858s
+  t= 160s  req=  11  erros=  0  média=14.687s
+  t= 170s  req=  13  erros=  0  média=21.078s
+  t= 180s  req=  11  erros=  0  média=18.109s
+  t= 190s  req=   9  erros=  0  média=21.099s
+  t= 200s  req=  11  erros=  0  média=20.273s
+  t= 210s  req=   5  erros=  0  média=9.449s
+  t= 220s  req=  11  erros=  0  média=28.252s
+  t= 230s  req=  10  erros=  0  média=17.378s
+  t= 240s  req=  14  erros=  0  média=19.247s
+  t= 250s  req=  10  erros=  0  média=14.736s
+  t= 260s  req=  11  erros=  0  média=22.546s
+  t= 270s  req=   5  erros=  0  média=14.944s
+  t= 280s  req=  11  erros=  0  média=19.504s
+  t= 290s  req=  12  erros=  0  média=25.096s
+  t= 300s  req=  12  erros=  0  média=16.752s
+  t= 310s  req=   9  erros=  0  média=12.938s
+  t= 320s  req=   9  erros=  0  média=20.468s
+  t= 330s  req=  12  erros=  0  média=25.823s
+  t= 340s  req=   9  erros=  0  média=18.557s
+  t= 350s  req=  14  erros=  0  média=16.352s
+  t= 360s  req=   7  erros=  0  média=25.434s
+  t= 370s  req=   9  erros=  0  média=19.200s
+  t= 380s  req=  11  erros=  0  média=11.108s
+  t= 390s  req=  15  erros=  0  média=25.446s
+  t= 400s  req=   8  erros=  0  média=14.881s
+  t= 410s  req=  15  erros=  0  média=18.373s
+  t= 420s  req=   8  erros=  0  média=20.754s
+  t= 430s  req=   9  erros=  0  média=6.543s
+  t= 440s  req=   6  erros=  0  média=31.933s
+  t= 450s  req=  17  erros=  0  média=26.266s
+  t= 460s  req=  10  erros=  0  média=13.363s
+  t= 470s  req=   9  erros=  0  média=8.715s
+  t= 480s  req=  12  erros=  0  média=23.278s
+  t= 490s  req=  11  erros=  0  média=18.191s
+  t= 500s  req=  14  erros=  0  média=17.947s
+  t= 510s  req=   8  erros=  0  média=13.689s
+  t= 520s  req=  12  erros=  0  média=20.747s
+  t= 530s  req=  13  erros=  0  média=19.278s
+  t= 540s  req=  13  erros=  0  média=14.869s
+  t= 550s  req=  11  erros=  0  média=13.781s
+  t= 560s  req=   7  erros=  0  média=14.228s
+  t= 570s  req=  10  erros=  0  média=26.636s
+  t= 580s  req=  12  erros=  0  média=21.851s
+  t= 590s  req=  13  erros=  0  média=15.825s
+  t= 600s  req=  13  erros=  0  média=19.554s
+[warmup] req=738 ok=738 erros=0 rps=1.23 média=15.993s p50=9.359s p95=39.460s p99=43.083s
+
+758 requisições gravadas em /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/cpu/cpu-vpa-auto/20261203-181900/warmup_requests.csv

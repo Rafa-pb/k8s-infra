@@ -1,0 +1,39 @@
+URL: http://192.168.49.2:30080/cpu?n=3000000
+
+=== fase 'low': 5 clientes por 60s ===
+  t=  10s  req=   6  erros=  0  média=4.665s
+  t=  20s  req=  13  erros=  0  média=4.861s
+  t=  30s  req=   9  erros=  0  média=4.471s
+  t=  40s  req=   7  erros=  0  média=6.708s
+  t=  50s  req=  11  erros=  0  média=5.073s
+  t=  60s  req=  12  erros=  0  média=4.625s
+[low] req=58 ok=58 erros=0 rps=0.97 média=4.994s p50=5.064s p95=8.677s p99=9.053s
+
+=== fase 'medium': 20 clientes por 90s ===
+  t=  10s  req=   2  erros=  0  média=7.787s
+  t=  20s  req=   8  erros=  0  média=13.985s
+  t=  30s  req=  11  erros=  0  média=13.129s
+  t=  40s  req=  12  erros=  0  média=16.420s
+  t=  50s  req=  11  erros=  0  média=30.824s
+  t=  60s  req=   9  erros=  0  média=11.947s
+  t=  70s  req=  11  erros=  0  média=21.053s
+  t=  80s  req=  12  erros=  0  média=16.629s
+  t=  90s  req=  10  erros=  0  média=22.777s
+[medium] req=81 ok=81 erros=0 rps=0.90 média=18.381s p50=9.696s p95=42.407s p99=44.018s
+
+=== fase 'high': 50 clientes por 120s ===
+  t=  10s  req=   1  erros=  0  média=36.001s
+  t=  20s  req=   4  erros=  0  média=36.724s
+  t=  30s  req=   5  erros=  0  média=42.919s
+  t=  40s  req=   3  erros=  0  média=49.785s
+  t=  50s  req=   8  erros=  0  média=51.085s
+  t=  60s  req=  25  erros=  0  média=55.410s
+  t=  70s  req=   3  erros=  0  média=33.917s
+  t=  80s  req=  17  erros=  0  média=50.099s
+  t=  90s  req=  18  erros=  0  média=67.018s
+  t= 100s  req=   4  erros=  0  média=37.764s
+  t= 110s  req=   7  erros=  0  média=36.518s
+  t= 120s  req=  13  erros=  0  média=41.807s
+[high] req=88 ok=88 erros=0 rps=0.73 média=51.288s p50=55.853s p95=87.756s p99=89.423s
+
+302 requisições gravadas em /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/cpu/cpu-vpa-auto/20261203-181900/requests.csv

@@ -1,0 +1,2 @@
+{"app":"io","policy":"io-hpa-rapido","manifest":"k8s/hpa/io-hpa-rapido.yaml","url":"http://192.168.49.2:30080/io?size=10",
+ "phases":"low:5:60,medium:15:90,high:30:120,cooldown:0:420","warmup_s":0,"start":1796331290,"end":1796331980}

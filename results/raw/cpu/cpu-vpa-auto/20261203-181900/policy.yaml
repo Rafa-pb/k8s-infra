@@ -1,0 +1,21 @@
+﻿apiVersion: autoscaling.k8s.io/v1
+kind: VerticalPodAutoscaler
+metadata:
+  name: vpa-cpu-auto
+spec:
+  targetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: app-cpu
+  updatePolicy:
+    updateMode: "Auto"
+  resourcePolicy:
+    containerPolicies:
+    - containerName: app
+      minAllowed:
+        cpu: 100m
+        memory: 64Mi
+      maxAllowed:
+        cpu: "2"
+        memory: 512Mi
+      controlledResources: ["cpu", "memory"]

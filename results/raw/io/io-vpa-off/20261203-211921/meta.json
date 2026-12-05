@@ -1,0 +1,2 @@
+{"app":"io","policy":"io-vpa-off","manifest":"k8s/vpa/io-vpa-off.yaml","url":"http://192.168.49.2:30080/io?size=10",
+ "phases":"low:5:60,medium:15:90,high:30:120","warmup_s":300,"start":1796333151,"end":1796333425}

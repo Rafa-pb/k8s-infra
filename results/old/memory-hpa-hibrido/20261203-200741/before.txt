@@ -1,0 +1,9 @@
+2026-12-03T20:09:00Z
+NAME                          READY   STATUS    RESTARTS   AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+app-memory-6bc9774b77-4v4np   1/1     Running   0          65s   10.244.0.72   minikube   <none>           <none>
+app-memory-6bc9774b77-7pkdb   1/1     Running   0          77s   10.244.0.71   minikube   <none>           <none>
+NAME                          CPU_REQ   MEM_REQ   CPU_LIM   MEM_LIM
+app-memory-6bc9774b77-4v4np   100m      256Mi     500m      1Gi
+app-memory-6bc9774b77-7pkdb   100m      256Mi     500m      1Gi
+NAME                                                     REFERENCE               TARGETS                               MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/hpa-memory-hibrido   Deployment/app-memory   memory: 13%/80%, cpu: <unknown>/50%   2         8         2          22s

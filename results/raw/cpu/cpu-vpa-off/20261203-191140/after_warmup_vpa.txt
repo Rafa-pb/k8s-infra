@@ -1,0 +1,5 @@
+NAME          MODE   CPU     MEM     PROVIDED   AGE     MINREPLICAS   OOMSECONDS
+vpa-cpu-off   Off    1101m   250Mi   True       5m29s                 
+NAME                       CPU_REQ   MEM_REQ
+app-cpu-7d95d768cb-98wzd   250m      64Mi
+app-cpu-7d95d768cb-msbnv   250m      64Mi

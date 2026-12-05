@@ -1,0 +1,2 @@
+{"app":"io","policy":"io-hpa-estabilizado","manifest":"k8s/hpa/io-hpa-estabilizado.yaml","url":"http://192.168.49.2:30080/io?size=10",
+ "phases":"low:5:60,medium:15:90,high:30:120,cooldown:0:420","warmup_s":0,"start":1796332067,"end":1796332757}

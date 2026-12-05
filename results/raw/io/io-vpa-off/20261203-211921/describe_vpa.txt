@@ -1,0 +1,40 @@
+Name:         vpa-io-off
+Namespace:    default
+Labels:       <none>
+Annotations:  <none>
+API Version:  autoscaling.k8s.io/v1
+Kind:         VerticalPodAutoscaler
+Metadata:
+  Creation Timestamp:  2026-12-03T21:20:26Z
+  Generation:          1
+  Resource Version:    613318
+  UID:                 27b9bb8c-35fa-4edb-a776-2cc76b12ea5a
+Spec:
+  Target Ref:
+    API Version:  apps/v1
+    Kind:         StatefulSet
+    Name:         app-io
+  Update Policy:
+    Update Mode:  Off
+Status:
+  Conditions:
+    Last Transition Time:  2026-12-03T21:21:25Z
+    Status:                True
+    Type:                  RecommendationProvided
+  Observed Generation:     1
+  Recommendation:
+    Container Recommendations:
+      Container Name:  app
+      Lower Bound:
+        Cpu:     81m
+        Memory:  250Mi
+      Target:
+        Cpu:     126m
+        Memory:  250Mi
+      Uncapped Target:
+        Cpu:     126m
+        Memory:  250Mi
+      Upper Bound:
+        Cpu:     19919m
+        Memory:  20046795033
+Events:          <none>

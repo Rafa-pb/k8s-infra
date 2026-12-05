@@ -1,0 +1,2 @@
+{"app":"cpu","policy":"cpu-hpa-agressivo","manifest":"k8s/hpa/cpu-hpa-agressivo.yaml","url":"http://192.168.49.2:30080/cpu?n=3000000",
+ "phases":"low:5:60,medium:20:90,high:50:120,cooldown:0:330","warmup_s":0,"start":1796320653,"end":1796321253}

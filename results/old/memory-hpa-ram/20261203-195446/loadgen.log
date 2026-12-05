@@ -1,0 +1,84 @@
+URL: http://192.168.49.2:30080/memory?size=1500
+
+=== fase 'low': 5 clientes por 60s ===
+  t=  10s  req=  75  erros=  0  média=0.623s
+  t=  20s  req= 116  erros=  0  média=0.436s
+  t=  30s  req=  89  erros=  0  média=0.548s
+  t=  40s  req=  85  erros=  0  média=0.622s
+  t=  50s  req= 113  erros=  0  média=0.438s
+  t=  60s  req=  94  erros=  0  média=0.501s
+[low] req=572 ok=572 erros=0 rps=9.53 média=0.517s p50=0.475s p95=1.073s p99=1.298s
+
+=== fase 'medium': 20 clientes por 90s ===
+  t=  10s  req= 100  erros=  0  média=1.790s
+  t=  20s  req= 101  erros=  0  média=1.978s
+  t=  30s  req=  90  erros=  0  média=2.239s
+  t=  40s  req=  92  erros=  0  média=1.937s
+  t=  50s  req= 115  erros=  0  média=1.994s
+  t=  60s  req=  99  erros=  0  média=1.979s
+  t=  70s  req=  92  erros=  0  média=2.068s
+  t=  80s  req=  99  erros=  0  média=2.213s
+  t=  90s  req= 100  erros=  0  média=1.896s
+[medium] req=883 ok=883 erros=0 rps=9.81 média=2.013s p50=1.910s p95=4.126s p99=4.684s
+
+=== fase 'high': 40 clientes por 120s ===
+  t=  10s  req= 101  erros=  0  média=4.035s
+  t=  20s  req= 156  erros=  0  média=2.332s
+  t=  30s  req= 158  erros=  0  média=2.707s
+  t=  40s  req= 157  erros=  0  média=2.397s
+  t=  50s  req= 164  erros=  0  média=2.267s
+  t=  60s  req= 173  erros=  0  média=2.596s
+  t=  70s  req= 168  erros=  0  média=2.487s
+  t=  80s  req= 137  erros=  0  média=2.393s
+  t=  90s  req= 167  erros=  0  média=2.709s
+  t= 100s  req= 143  erros=  0  média=2.572s
+  t= 110s  req= 170  erros=  0  média=2.390s
+  t= 120s  req= 135  erros=  0  média=2.923s
+[high] req=1809 ok=1809 erros=0 rps=15.07 média=2.610s p50=2.225s p95=5.700s p99=7.384s
+
+=== fase 'cooldown': 0 clientes por 420s ===
+  t=  10s  req=  40  erros=  0  média=5.151s
+  t=  20s  req=   0  erros=  0  média=nans
+  t=  30s  req=   0  erros=  0  média=nans
+  t=  40s  req=   0  erros=  0  média=nans
+  t=  50s  req=   0  erros=  0  média=nans
+  t=  60s  req=   0  erros=  0  média=nans
+  t=  70s  req=   0  erros=  0  média=nans
+  t=  80s  req=   0  erros=  0  média=nans
+  t=  90s  req=   0  erros=  0  média=nans
+  t= 100s  req=   0  erros=  0  média=nans
+  t= 110s  req=   0  erros=  0  média=nans
+  t= 120s  req=   0  erros=  0  média=nans
+  t= 130s  req=   0  erros=  0  média=nans
+  t= 140s  req=   0  erros=  0  média=nans
+  t= 150s  req=   0  erros=  0  média=nans
+  t= 160s  req=   0  erros=  0  média=nans
+  t= 170s  req=   0  erros=  0  média=nans
+  t= 180s  req=   0  erros=  0  média=nans
+  t= 190s  req=   0  erros=  0  média=nans
+  t= 200s  req=   0  erros=  0  média=nans
+  t= 210s  req=   0  erros=  0  média=nans
+  t= 220s  req=   0  erros=  0  média=nans
+  t= 230s  req=   0  erros=  0  média=nans
+  t= 240s  req=   0  erros=  0  média=nans
+  t= 250s  req=   0  erros=  0  média=nans
+  t= 260s  req=   0  erros=  0  média=nans
+  t= 270s  req=   0  erros=  0  média=nans
+  t= 280s  req=   0  erros=  0  média=nans
+  t= 290s  req=   0  erros=  0  média=nans
+  t= 300s  req=   0  erros=  0  média=nans
+  t= 310s  req=   0  erros=  0  média=nans
+  t= 320s  req=   0  erros=  0  média=nans
+  t= 330s  req=   0  erros=  0  média=nans
+  t= 340s  req=   0  erros=  0  média=nans
+  t= 350s  req=   0  erros=  0  média=nans
+  t= 360s  req=   0  erros=  0  média=nans
+  t= 370s  req=   0  erros=  0  média=nans
+  t= 380s  req=   0  erros=  0  média=nans
+  t= 390s  req=   0  erros=  0  média=nans
+  t= 400s  req=   0  erros=  0  média=nans
+  t= 410s  req=   0  erros=  0  média=nans
+  t= 420s  req=   0  erros=  0  média=nans
+[cooldown] sem requisições
+
+3329 requisições gravadas em /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/memory/memory-hpa-ram/20261203-195446/requests.csv

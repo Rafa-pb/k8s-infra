@@ -1,0 +1,36 @@
+URL: http://192.168.49.2:30080/cpu?n=3000000
+
+=== fase 'warmup': 20 clientes por 300s ===
+  t=  10s  req=  17  erros=  0  média=7.404s
+  t=  20s  req=  29  erros=  0  média=6.507s
+  t=  30s  req=  33  erros=  0  média=6.457s
+  t=  40s  req=  30  erros=  0  média=7.082s
+  t=  50s  req=  31  erros=  0  média=6.119s
+  t=  60s  req=  32  erros=  0  média=6.257s
+  t=  70s  req=  22  erros=  0  média=7.868s
+  t=  80s  req=  32  erros=  0  média=6.903s
+  t=  90s  req=  33  erros=  0  média=6.884s
+  t= 100s  req=  28  erros=  0  média=6.269s
+  t= 110s  req=  31  erros=  0  média=6.309s
+  t= 120s  req=  29  erros=  0  média=6.261s
+  t= 130s  req=  21  erros=  0  média=6.121s
+  t= 140s  req=  28  erros=  0  média=9.879s
+  t= 150s  req=  32  erros=  0  média=7.232s
+  t= 160s  req=  23  erros=  0  média=6.150s
+  t= 170s  req=  24  erros=  0  média=9.457s
+  t= 180s  req=  27  erros=  0  média=6.496s
+  t= 190s  req=  30  erros=  0  média=7.157s
+  t= 200s  req=  32  erros=  0  média=6.256s
+  t= 210s  req=  28  erros=  0  média=6.968s
+  t= 220s  req=  28  erros=  0  média=7.183s
+  t= 230s  req=  27  erros=  0  média=6.018s
+  t= 240s  req=  21  erros=  0  média=9.487s
+  t= 250s  req=  30  erros=  0  média=8.898s
+  t= 260s  req=  30  erros=  0  média=6.393s
+  t= 270s  req=  28  erros=  0  média=6.113s
+  t= 280s  req=  29  erros=  0  média=7.886s
+  t= 290s  req=  24  erros=  0  média=7.308s
+  t= 300s  req=  27  erros=  0  média=7.588s
+[warmup] req=836 ok=836 erros=0 rps=2.79 média=7.053s p50=7.292s p95=13.715s p99=15.619s
+
+856 requisições gravadas em /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/cpu/cpu-vpa-off/20261203-180737/warmup_requests.csv

@@ -1,0 +1,5 @@
+NAME              MODE   CPU   MEM         PROVIDED   AGE   MINREPLICAS   OOMSECONDS
+vpa-memory-auto   Auto   1     323522422   True       10m                 
+NAME                         CPU_REQ   MEM_REQ
+app-memory-c5fbc4559-fhlsl   1         323522422
+app-memory-c5fbc4559-xtq8f   1         323522422

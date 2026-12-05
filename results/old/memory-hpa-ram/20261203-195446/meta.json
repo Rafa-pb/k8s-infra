@@ -1,0 +1,2 @@
+{"app":"memory","policy":"memory-hpa-ram","manifest":"k8s/hpa/memory-hpa-ram.yaml","url":"http://192.168.49.2:30080/memory?size=1500",
+ "phases":"low:5:60,medium:20:90,high:40:120,cooldown:0:420","warmup_s":0,"start":1796327766,"end":1796328456}

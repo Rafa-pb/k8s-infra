@@ -1,0 +1,9 @@
+2026-12-03T18:20:19Z
+NAME                       READY   STATUS    RESTARTS   AGE   IP            NODE       NOMINATED NODE   READINESS GATES
+app-cpu-74df7658dd-g8r2d   1/1     Running   0          64s   10.244.0.38   minikube   <none>           <none>
+app-cpu-74df7658dd-mjn2g   1/1     Running   0          76s   10.244.0.37   minikube   <none>           <none>
+NAME                       CPU_REQ   MEM_REQ   CPU_LIM   MEM_LIM
+app-cpu-74df7658dd-g8r2d   250m      64Mi      1         256Mi
+app-cpu-74df7658dd-mjn2g   250m      64Mi      1         256Mi
+NAME                                                    MODE   CPU   MEM   PROVIDED   AGE
+verticalpodautoscaler.autoscaling.k8s.io/vpa-cpu-auto   Auto                          21s

@@ -1,0 +1,5 @@
+NAME             MODE   CPU    MEM         PROVIDED   AGE     MINREPLICAS   OOMSECONDS
+vpa-memory-off   Off    587m   297164212   True       5m24s                 
+NAME                         CPU_REQ   MEM_REQ
+app-memory-8489bbd8c-nx44q   100m      256Mi
+app-memory-8489bbd8c-p6vrs   100m      256Mi

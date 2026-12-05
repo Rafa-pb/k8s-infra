@@ -1,0 +1,39 @@
+URL: http://192.168.49.2:30080/memory?size=1500
+
+=== fase 'low': 5 clientes por 60s ===
+  t=  10s  req= 180  erros=  0  média=0.269s
+  t=  20s  req= 217  erros=  0  média=0.236s
+  t=  30s  req= 215  erros=  0  média=0.232s
+  t=  40s  req= 208  erros=  0  média=0.238s
+  t=  50s  req= 197  erros=  0  média=0.255s
+  t=  60s  req= 224  erros=  0  média=0.222s
+[low] req=1241 ok=1241 erros=0 rps=20.68 média=0.241s p50=0.218s p95=0.494s p99=0.562s
+
+=== fase 'medium': 20 clientes por 90s ===
+  t=  10s  req= 172  erros=  0  média=1.116s
+  t=  20s  req= 206  erros=  0  média=0.975s
+  t=  30s  req= 205  erros=  0  média=0.970s
+  t=  40s  req= 172  erros=  0  média=1.129s
+  t=  50s  req= 211  erros=  0  média=1.005s
+  t=  60s  req= 209  erros=  0  média=0.928s
+  t=  70s  req= 192  erros=  0  média=1.040s
+  t=  80s  req= 201  erros=  0  média=1.011s
+  t=  90s  req= 213  erros=  0  média=0.919s
+[medium] req=1776 ok=1776 erros=0 rps=19.73 média=1.007s p50=0.909s p95=2.111s p99=2.455s
+
+=== fase 'high': 40 clientes por 120s ===
+  t=  10s  req= 215  erros=  0  média=1.748s
+  t=  20s  req= 190  erros=  0  média=1.999s
+  t=  30s  req= 233  erros=  0  média=1.913s
+  t=  40s  req= 196  erros=  0  média=1.895s
+  t=  50s  req= 195  erros=  0  média=1.887s
+  t=  60s  req= 203  erros=  0  média=1.974s
+  t=  70s  req= 184  erros=  0  média=2.340s
+  t=  80s  req= 233  erros=  0  média=1.772s
+  t=  90s  req= 221  erros=  0  média=1.948s
+  t= 100s  req= 194  erros=  0  média=1.774s
+  t= 110s  req= 216  erros=  0  média=1.729s
+  t= 120s  req= 202  erros=  0  média=2.130s
+[high] req=2462 ok=2462 erros=0 rps=20.52 média=1.925s p50=1.890s p95=3.992s p99=4.547s
+
+5544 requisições gravadas em /home/ubuntu/demanda-provisionamento-desempenho/k8s-infra/results/raw/memory/memory-vpa-auto/20261203-223114/requests.csv
