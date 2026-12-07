@@ -3,7 +3,7 @@
 **Disciplina:** Provisionamento e Otimização de Infraestrutura (POI), UFCG / LSD
 **Grupo:** Grupo 18
 **Integrantes:**
-* Rafael Alencar Adelino de Lima
+* Rafael Alencar Adelino de Lima - 123110785
 * Heitor de Souza Alves - 123110811
 * André Tharssys Marques Soares - 123110543
 
